@@ -2,6 +2,7 @@ import 'dart:async';
 import 'dart:convert';
 
 import 'package:flutter/foundation.dart';
+import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
 import 'package:latlong2/latlong.dart';
 
@@ -20,6 +21,7 @@ class NearbyPlacesService {
   final http.Client _client;
   final String _apiBaseUrl;
   final Duration _requestTimeout;
+  Future<List<NearbyPlace>>? _publicToilets;
 
   Future<http.Response> _getWithRetry(Uri uri) async {
     try {
@@ -85,7 +87,7 @@ class NearbyPlacesService {
     if (decoded is! Map || decoded['places'] is! List) {
       throw Exception('Nearby places returned an invalid response.');
     }
-    return (decoded['places'] as List)
+    final List<NearbyPlace> places = (decoded['places'] as List)
         .whereType<Map>()
         .map(
           (Map item) => NearbyPlace.fromJson(
@@ -95,6 +97,105 @@ class NearbyPlacesService {
         .where(
           (NearbyPlace place) => place.latitude != 0 && place.longitude != 0,
         )
+        .toList(growable: false);
+    if (category != NearbyCategory.toilets && category != NearbyCategory.all) {
+      return places;
+    }
+
+    return _mergeBundledToilets(
+      places,
+      center: LatLng(latitude, longitude),
+      category: category,
+      radiusMeters: radiusMeters,
+    );
+  }
+
+  Future<List<NearbyPlace>> _mergeBundledToilets(
+    List<NearbyPlace> places, {
+    required LatLng center,
+    required NearbyCategory category,
+    required int radiusMeters,
+  }) async {
+    final List<NearbyPlace> bundled = await (_publicToilets ??=
+        _loadPublicToilets());
+    final Distance distance = const Distance();
+    final List<NearbyPlace> nearbyToilets = bundled
+        .map((NearbyPlace place) {
+          final int distanceMeters = distance(center, place.point).round();
+          return NearbyPlace(
+            id: place.id,
+            name: place.name,
+            category: place.category,
+            latitude: place.latitude,
+            longitude: place.longitude,
+            distanceMeters: distanceMeters,
+          );
+        })
+        .where((NearbyPlace place) => place.distanceMeters <= radiusMeters)
+        .toList();
+
+    final List<NearbyPlace> merged = <NearbyPlace>[...places, ...nearbyToilets]
+      ..sort(
+        (NearbyPlace a, NearbyPlace b) =>
+            a.distanceMeters.compareTo(b.distanceMeters),
+      );
+
+    if (category == NearbyCategory.all) {
+      var toiletCount = 0;
+      return merged
+          .where((NearbyPlace place) {
+            if (place.category != NearbyCategory.toilets) {
+              return true;
+            }
+            toiletCount++;
+            return toiletCount <= 8;
+          })
+          .toList(growable: false);
+    }
+    return merged.take(30).toList(growable: false);
+  }
+
+  Future<List<NearbyPlace>> _loadPublicToilets() async {
+    final String asset = await rootBundle.loadString(
+      'assets/public_toilets.json',
+    );
+    final dynamic decoded = jsonDecode(asset);
+    if (decoded is! List) {
+      throw const FormatException('Public toilet data must be a list.');
+    }
+
+    return decoded
+        .map((dynamic item) {
+          if (item is! Map) {
+            throw const FormatException(
+              'Public toilet entry must be an object.',
+            );
+          }
+          final Object? id = item['id'];
+          final Object? name = item['name'];
+          final Object? latitude = item['latitude'];
+          final Object? longitude = item['longitude'];
+          if (id is! String ||
+              name is! String ||
+              latitude is! num ||
+              longitude is! num ||
+              !latitude.isFinite ||
+              !longitude.isFinite ||
+              latitude < -90 ||
+              latitude > 90 ||
+              longitude < -180 ||
+              longitude > 180) {
+            throw const FormatException('Invalid public toilet entry.');
+          }
+          return NearbyPlace(
+            id: id,
+            name: name,
+            category: NearbyCategory.toilets,
+            latitude: latitude.toDouble(),
+            longitude: longitude.toDouble(),
+            distanceMeters: 0,
+          );
+        })
         .toList(growable: false);
   }
 

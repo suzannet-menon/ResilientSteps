@@ -17,8 +17,8 @@ import 'route_info_card.dart';
 
 int _routeEtaMinutes(ScoredRoute route) =>
     route.durationMinutes == null || route.durationMinutes! <= 0
-        ? (route.totalDistanceMeters / 80).clamp(1, 180).round()
-        : route.durationMinutes!.clamp(1, 180).round();
+    ? (route.totalDistanceMeters / 80).clamp(1, 180).round()
+    : route.durationMinutes!.clamp(1, 180).round();
 
 class NavigationCard extends StatefulWidget {
   const NavigationCard({
@@ -49,7 +49,8 @@ class NavigationCard extends StatefulWidget {
 }
 
 class _NavigationCardState extends State<NavigationCard> {
-  bool _cardExpanded = false;  @override
+  bool _cardExpanded = false;
+  @override
   void didUpdateWidget(covariant NavigationCard oldWidget) {
     super.didUpdateWidget(oldWidget);
     if (widget.navState != NavigationState.active &&
@@ -241,9 +242,7 @@ class _NavigationCardState extends State<NavigationCard> {
                                   'Navigating',
                                   maxLines: 1,
                                   overflow: TextOverflow.ellipsis,
-                                  style: Theme.of(context)
-                                      .textTheme
-                                      .titleMedium
+                                  style: Theme.of(context).textTheme.titleMedium
                                       ?.copyWith(
                                         color: const Color(0xFF0E1B2A),
                                         fontWeight: FontWeight.w800,
@@ -284,9 +283,7 @@ class _NavigationCardState extends State<NavigationCard> {
                           const SizedBox(height: 3),
                           Text(
                             '$etaMinutes min  •  $distLabel  •  ETA $etaStr',
-                            style: Theme.of(context)
-                                .textTheme
-                                .bodySmall
+                            style: Theme.of(context).textTheme.bodySmall
                                 ?.copyWith(
                                   color: const Color(0xFF5E6D80),
                                   fontWeight: FontWeight.w500,
@@ -344,7 +341,8 @@ class _NavigationCardState extends State<NavigationCard> {
               Wrap(
                 spacing: 10,
                 runSpacing: 8,
-                children: <Widget>[                  _RouteChip(
+                children: <Widget>[
+                  _RouteChip(
                     label: 'Climate-Smart  •  $etaMinutes min',
                     selected: true,
                     onTap: () {},
@@ -703,8 +701,8 @@ class WalkSafeBottomSheet extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ThemeData theme = Theme.of(context);
-    final bool hasDestination = destinationLabel != null &&
-        destinationLabel!.trim().isNotEmpty;
+    final bool hasDestination =
+        destinationLabel != null && destinationLabel!.trim().isNotEmpty;
 
     return ConstrainedBox(
       constraints: const BoxConstraints(maxWidth: 560),
@@ -840,7 +838,8 @@ class _OriginConfirmCard extends StatelessWidget {
 
   static const Color _deepGreen = Color(0xFF1B6B3A);
 
-  bool get _visible => originLoading || originNeedsConfirm || (originLabel != null);
+  bool get _visible =>
+      originLoading || originNeedsConfirm || (originLabel != null);
 
   @override
   Widget build(BuildContext context) {
@@ -905,13 +904,19 @@ class _OriginConfirmCard extends StatelessWidget {
             const SizedBox(
               width: 20,
               height: 20,
-              child: CircularProgressIndicator(strokeWidth: 2.2, color: _deepGreen),
+              child: CircularProgressIndicator(
+                strokeWidth: 2.2,
+                color: _deepGreen,
+              ),
             )
           else if (originNeedsConfirm && originLabel != null) ...<Widget>[
             TextButton(
               onPressed: onOriginConfirm,
               style: TextButton.styleFrom(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 8,
+                ),
                 minimumSize: Size.zero,
                 tapTargetSize: MaterialTapTargetSize.shrinkWrap,
               ),
@@ -927,7 +932,10 @@ class _OriginConfirmCard extends StatelessWidget {
             TextButton(
               onPressed: onChangeOrigin,
               style: TextButton.styleFrom(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 8,
+                ),
                 minimumSize: Size.zero,
                 tapTargetSize: MaterialTapTargetSize.shrinkWrap,
               ),
@@ -944,7 +952,10 @@ class _OriginConfirmCard extends StatelessWidget {
             TextButton(
               onPressed: onChangeOrigin,
               style: TextButton.styleFrom(
-                padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 8),
+                padding: const EdgeInsets.symmetric(
+                  horizontal: 10,
+                  vertical: 8,
+                ),
                 minimumSize: Size.zero,
                 tapTargetSize: MaterialTapTargetSize.shrinkWrap,
               ),
@@ -1072,7 +1083,9 @@ class _WeatherBanner extends StatelessWidget {
       child: Row(
         children: <Widget>[
           Icon(
-            severe ? Icons.local_fire_department_outlined : Icons.wb_sunny_outlined,
+            severe
+                ? Icons.local_fire_department_outlined
+                : Icons.wb_sunny_outlined,
             color: severe ? const Color(0xFFC75B48) : const Color(0xFFF59E0B),
             size: 18,
           ),
@@ -1081,7 +1094,9 @@ class _WeatherBanner extends StatelessWidget {
             child: Text(
               'Heat Index: $label ($heatPct%) — shade-aware routing enabled',
               style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                color: severe ? const Color(0xFF9A3D2E) : const Color(0xFF92400E),
+                color: severe
+                    ? const Color(0xFF9A3D2E)
+                    : const Color(0xFF92400E),
                 fontWeight: FontWeight.w600,
               ),
             ),
@@ -1224,6 +1239,10 @@ class NearbyCategoryChip extends StatelessWidget {
         icon = Icons.near_me_rounded;
       case NearbyCategory.hospital:
         icon = Icons.local_hospital_rounded;
+      case NearbyCategory.pharmacy:
+        icon = Icons.medical_services_rounded;
+      case NearbyCategory.toilets:
+        icon = Icons.wc_rounded;
       case NearbyCategory.police:
         icon = Icons.local_police_rounded;
       case NearbyCategory.metro:
@@ -1421,6 +1440,7 @@ class HomeScreenBody extends StatelessWidget {
   final bool originNeedsConfirm;
   final VoidCallback onOriginConfirm;
   final VoidCallback onChangeOrigin;
+
   /// Set on the confirmed route start/end to surface a Nearby-place badge
   /// chip next to the safety-zones toggle.
   final String? startNearbyLabel;
@@ -1796,20 +1816,14 @@ class _RouteChip extends StatelessWidget {
           color: selected ? const Color(0xFF0E1B2A) : Colors.transparent,
           borderRadius: BorderRadius.circular(20),
           border: Border.all(
-            color: selected
-                ? const Color(0xFF0E1B2A)
-                : const Color(0xFFD0D8E4),
+            color: selected ? const Color(0xFF0E1B2A) : const Color(0xFFD0D8E4),
           ),
         ),
         child: Row(
           mainAxisSize: MainAxisSize.min,
           children: <Widget>[
             if (selected) ...<Widget>[
-              const Icon(
-                Icons.check_rounded,
-                color: Colors.white,
-                size: 14,
-              ),
+              const Icon(Icons.check_rounded, color: Colors.white, size: 14),
               const SizedBox(width: 4),
             ],
             Flexible(
@@ -1818,9 +1832,7 @@ class _RouteChip extends StatelessWidget {
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: Theme.of(context).textTheme.bodySmall?.copyWith(
-                  color: selected
-                      ? Colors.white
-                      : const Color(0xFF4E5E73),
+                  color: selected ? Colors.white : const Color(0xFF4E5E73),
                   fontWeight: FontWeight.w600,
                 ),
               ),

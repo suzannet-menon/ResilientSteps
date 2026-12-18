@@ -71,6 +71,7 @@ flutter:
     - assets/f-logo.png
     - assets/logo_icon.png
     - assets/logo_icon_fg.png
+    - assets/public_toilets.json
 
   # To add assets to your application, add an assets section, like this:
   # assets:

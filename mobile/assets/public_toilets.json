@@ -1,0 +1,3284 @@
+[
+  {
+    "id": "toilet-kml/1",
+    "name": "facility 58",
+    "latitude": 18.56951570000001,
+    "longitude": 73.8748517
+  },
+  {
+    "id": "toilet-kml/2",
+    "name": "facility 59",
+    "latitude": 18.56952,
+    "longitude": 73.8749136
+  },
+  {
+    "id": "toilet-kml/3",
+    "name": "facility 60",
+    "latitude": 18.49657950000001,
+    "longitude": 73.86819980000001
+  },
+  {
+    "id": "toilet-kml/4",
+    "name": "facility 61",
+    "latitude": 18.4571085,
+    "longitude": 73.85105979999999
+  },
+  {
+    "id": "toilet-kml/5",
+    "name": "facility 62",
+    "latitude": 18.56984589999999,
+    "longitude": 73.87475230000001
+  },
+  {
+    "id": "toilet-kml/6",
+    "name": "facility 63",
+    "latitude": 18.4950799,
+    "longitude": 73.86760329999998
+  },
+  {
+    "id": "toilet-kml/7",
+    "name": "facility 64",
+    "latitude": 18.49517820000002,
+    "longitude": 73.86779599999998
+  },
+  {
+    "id": "toilet-kml/8",
+    "name": "facility 65",
+    "latitude": 18.5031136,
+    "longitude": 73.8452706
+  },
+  {
+    "id": "toilet-kml/9",
+    "name": "facility 66",
+    "latitude": 18.56882150000001,
+    "longitude": 73.8741938
+  },
+  {
+    "id": "toilet-kml/10",
+    "name": "facility 67",
+    "latitude": 18.49515500000002,
+    "longitude": 73.866535
+  },
+  {
+    "id": "toilet-kml/11",
+    "name": "facility 68",
+    "latitude": 18.50979290000001,
+    "longitude": 73.8209222
+  },
+  {
+    "id": "toilet-kml/12",
+    "name": "facility 69",
+    "latitude": 18.56876560000002,
+    "longitude": 73.87416029999999
+  },
+  {
+    "id": "toilet-kml/13",
+    "name": "facility 70",
+    "latitude": 18.50979290000001,
+    "longitude": 73.8209222
+  },
+  {
+    "id": "toilet-kml/14",
+    "name": "facility 71",
+    "latitude": 18.56864379999997,
+    "longitude": 73.8741879
+  },
+  {
+    "id": "toilet-kml/15",
+    "name": "facility 73",
+    "latitude": 18.5099758,
+    "longitude": 73.81979010000002
+  },
+  {
+    "id": "toilet-kml/16",
+    "name": "facility 74",
+    "latitude": 18.56747799999999,
+    "longitude": 73.8748517
+  },
+  {
+    "id": "toilet-kml/17",
+    "name": "facility 76",
+    "latitude": 18.50669080000002,
+    "longitude": 73.8575275
+  },
+  {
+    "id": "toilet-kml/18",
+    "name": "facility 77",
+    "latitude": 18.56710159999999,
+    "longitude": 73.876315
+  },
+  {
+    "id": "toilet-kml/19",
+    "name": "facility 78",
+    "latitude": 18.51240830000002,
+    "longitude": 73.82277160000002
+  },
+  {
+    "id": "toilet-kml/20",
+    "name": "facility 80",
+    "latitude": 18.50007359999999,
+    "longitude": 73.84356039999999
+  },
+  {
+    "id": "toilet-kml/21",
+    "name": "facility 81",
+    "latitude": 18.56278979999998,
+    "longitude": 73.8773738
+  },
+  {
+    "id": "toilet-kml/22",
+    "name": "facility 82",
+    "latitude": 18.51554659999998,
+    "longitude": 73.86431829999997
+  },
+  {
+    "id": "toilet-kml/23",
+    "name": "facility 84",
+    "latitude": 18.5060433,
+    "longitude": 73.85891370000003
+  },
+  {
+    "id": "toilet-kml/24",
+    "name": "facility 85",
+    "latitude": 18.5650555,
+    "longitude": 73.87879790000001
+  },
+  {
+    "id": "toilet-kml/25",
+    "name": "facility 86",
+    "latitude": 18.50132450000001,
+    "longitude": 73.84482620000001
+  },
+  {
+    "id": "toilet-kml/26",
+    "name": "facility 87",
+    "latitude": 18.54198519999998,
+    "longitude": 73.86466250000002
+  },
+  {
+    "id": "toilet-kml/27",
+    "name": "facility 88",
+    "latitude": 18.513105,
+    "longitude": 73.82210829999998
+  },
+  {
+    "id": "toilet-kml/28",
+    "name": "facility 89",
+    "latitude": 18.54193910000001,
+    "longitude": 73.86457280000003
+  },
+  {
+    "id": "toilet-kml/29",
+    "name": "facility 90",
+    "latitude": 18.51554659999998,
+    "longitude": 73.86431829999997
+  },
+  {
+    "id": "toilet-kml/30",
+    "name": "facility 91",
+    "latitude": 18.48695330000002,
+    "longitude": 73.85460499999999
+  },
+  {
+    "id": "toilet-kml/31",
+    "name": "facility 92",
+    "latitude": 18.51425159999998,
+    "longitude": 73.865155
+  },
+  {
+    "id": "toilet-kml/32",
+    "name": "facility 93",
+    "latitude": 18.48779759999998,
+    "longitude": 73.85425690000001
+  },
+  {
+    "id": "toilet-kml/33",
+    "name": "facility 94",
+    "latitude": 18.5084074,
+    "longitude": 73.85938369999998
+  },
+  {
+    "id": "toilet-kml/34",
+    "name": "facility 95",
+    "latitude": 18.50221780000002,
+    "longitude": 73.8438489
+  },
+  {
+    "id": "toilet-kml/35",
+    "name": "facility 96",
+    "latitude": 18.5134683,
+    "longitude": 73.82267160000002
+  },
+  {
+    "id": "toilet-kml/36",
+    "name": "facility 97",
+    "latitude": 18.48594160000001,
+    "longitude": 73.85271999999999
+  },
+  {
+    "id": "toilet-kml/37",
+    "name": "facility 99",
+    "latitude": 18.4992154,
+    "longitude": 73.85870890000002
+  },
+  {
+    "id": "toilet-kml/38",
+    "name": "facility 100",
+    "latitude": 18.5029054,
+    "longitude": 73.84373519999998
+  },
+  {
+    "id": "toilet-kml/39",
+    "name": "facility 102",
+    "latitude": 18.5744504,
+    "longitude": 73.8857165
+  },
+  {
+    "id": "toilet-kml/40",
+    "name": "facility 103",
+    "latitude": 18.51135660000001,
+    "longitude": 73.86346490000001
+  },
+  {
+    "id": "toilet-kml/41",
+    "name": "facility 104",
+    "latitude": 18.50249909999999,
+    "longitude": 73.8430876
+  },
+  {
+    "id": "toilet-kml/42",
+    "name": "facility 105",
+    "latitude": 18.5024552,
+    "longitude": 73.84322509999998
+  },
+  {
+    "id": "toilet-kml/43",
+    "name": "facility 106",
+    "latitude": 18.51055830000003,
+    "longitude": 73.86357
+  },
+  {
+    "id": "toilet-kml/44",
+    "name": "facility 107",
+    "latitude": 18.5146799,
+    "longitude": 73.82189829999999
+  },
+  {
+    "id": "toilet-kml/45",
+    "name": "facility 108",
+    "latitude": 18.51137999999999,
+    "longitude": 73.8640066
+  },
+  {
+    "id": "toilet-kml/46",
+    "name": "facility 109",
+    "latitude": 18.57318509999998,
+    "longitude": 73.8793663
+  },
+  {
+    "id": "toilet-kml/47",
+    "name": "facility 110",
+    "latitude": 18.51509830000001,
+    "longitude": 73.8215483
+  },
+  {
+    "id": "toilet-kml/48",
+    "name": "facility 111",
+    "latitude": 18.51100159999998,
+    "longitude": 73.86768000000001
+  },
+  {
+    "id": "toilet-kml/49",
+    "name": "facility 113",
+    "latitude": 18.57428559999999,
+    "longitude": 73.88053739999997
+  },
+  {
+    "id": "toilet-kml/50",
+    "name": "facility 114",
+    "latitude": 18.5129983,
+    "longitude": 73.8669166
+  },
+  {
+    "id": "toilet-kml/51",
+    "name": "facility 115",
+    "latitude": 18.51322569999999,
+    "longitude": 73.84541750000001
+  },
+  {
+    "id": "toilet-kml/52",
+    "name": "facility 116",
+    "latitude": 18.512495,
+    "longitude": 73.8213966
+  },
+  {
+    "id": "toilet-kml/53",
+    "name": "facility 117",
+    "latitude": 18.57470099999999,
+    "longitude": 73.8807098
+  },
+  {
+    "id": "toilet-kml/54",
+    "name": "facility 118",
+    "latitude": 18.51241490000001,
+    "longitude": 73.8660983
+  },
+  {
+    "id": "toilet-kml/55",
+    "name": "facility 119",
+    "latitude": 18.51034559999998,
+    "longitude": 73.84576579999998
+  },
+  {
+    "id": "toilet-kml/56",
+    "name": "facility 120",
+    "latitude": 18.49661149999999,
+    "longitude": 73.85743689999998
+  },
+  {
+    "id": "toilet-kml/57",
+    "name": "facility 121",
+    "latitude": 18.57471599999999,
+    "longitude": 73.88013089999998
+  },
+  {
+    "id": "toilet-kml/58",
+    "name": "facility 122",
+    "latitude": 18.50258819999997,
+    "longitude": 73.83544349999998
+  },
+  {
+    "id": "toilet-kml/59",
+    "name": "facility 123",
+    "latitude": 18.50672069999997,
+    "longitude": 73.82241029999999
+  },
+  {
+    "id": "toilet-kml/60",
+    "name": "facility 124",
+    "latitude": 18.46806259999999,
+    "longitude": 73.8681498
+  },
+  {
+    "id": "toilet-kml/61",
+    "name": "facility 126",
+    "latitude": 18.51263330000002,
+    "longitude": 73.86538989999998
+  },
+  {
+    "id": "toilet-kml/62",
+    "name": "facility 127",
+    "latitude": 18.51251160000002,
+    "longitude": 73.82146660000001
+  },
+  {
+    "id": "toilet-kml/63",
+    "name": "facility 128",
+    "latitude": 18.51275659999999,
+    "longitude": 73.86456499999998
+  },
+  {
+    "id": "toilet-kml/64",
+    "name": "facility 129",
+    "latitude": 18.49311,
+    "longitude": 73.81104829999998
+  },
+  {
+    "id": "toilet-kml/65",
+    "name": "facility 130",
+    "latitude": 18.50776769999999,
+    "longitude": 73.8504334
+  },
+  {
+    "id": "toilet-kml/66",
+    "name": "facility 132",
+    "latitude": 18.5039015,
+    "longitude": 73.85497279999997
+  },
+  {
+    "id": "toilet-kml/67",
+    "name": "facility 133",
+    "latitude": 18.50394470000002,
+    "longitude": 73.83841430000003
+  },
+  {
+    "id": "toilet-kml/68",
+    "name": "facility 134",
+    "latitude": 18.50813610000002,
+    "longitude": 73.8466367
+  },
+  {
+    "id": "toilet-kml/69",
+    "name": "facility 135",
+    "latitude": 18.50854829999999,
+    "longitude": 73.8621666
+  },
+  {
+    "id": "toilet-kml/70",
+    "name": "facility 136",
+    "latitude": 18.55034100000002,
+    "longitude": 73.85455890000001
+  },
+  {
+    "id": "toilet-kml/71",
+    "name": "facility 137",
+    "latitude": 18.54986460000001,
+    "longitude": 73.85497249999999
+  },
+  {
+    "id": "toilet-kml/72",
+    "name": "facility 139",
+    "latitude": 18.5066916,
+    "longitude": 73.86035
+  },
+  {
+    "id": "toilet-kml/73",
+    "name": "facility 141",
+    "latitude": 18.507405,
+    "longitude": 73.86038830000001
+  },
+  {
+    "id": "toilet-kml/74",
+    "name": "facility 142",
+    "latitude": 18.54614079999998,
+    "longitude": 73.85263969999998
+  },
+  {
+    "id": "toilet-kml/75",
+    "name": "facility 143",
+    "latitude": 18.5038797,
+    "longitude": 73.84702120000001
+  },
+  {
+    "id": "toilet-kml/76",
+    "name": "facility 144",
+    "latitude": 18.50730829999999,
+    "longitude": 73.86149830000001
+  },
+  {
+    "id": "toilet-kml/77",
+    "name": "facility 145",
+    "latitude": 18.5792153,
+    "longitude": 73.8986576
+  },
+  {
+    "id": "toilet-kml/78",
+    "name": "facility 146",
+    "latitude": 18.50281660000001,
+    "longitude": 73.813075
+  },
+  {
+    "id": "toilet-kml/79",
+    "name": "facility 147",
+    "latitude": 18.54250889999999,
+    "longitude": 73.85127909999999
+  },
+  {
+    "id": "toilet-kml/80",
+    "name": "facility 148",
+    "latitude": 18.50368689999999,
+    "longitude": 73.84661210000002
+  },
+  {
+    "id": "toilet-kml/81",
+    "name": "facility 149",
+    "latitude": 18.50375159999999,
+    "longitude": 73.86294500000001
+  },
+  {
+    "id": "toilet-kml/82",
+    "name": "facility 150",
+    "latitude": 18.50173779999999,
+    "longitude": 73.8461333
+  },
+  {
+    "id": "toilet-kml/83",
+    "name": "facility 152",
+    "latitude": 18.50379830000002,
+    "longitude": 73.86101500000002
+  },
+  {
+    "id": "toilet-kml/84",
+    "name": "facility 153",
+    "latitude": 18.53596839999999,
+    "longitude": 73.8512348
+  },
+  {
+    "id": "toilet-kml/85",
+    "name": "facility 156",
+    "latitude": 18.5023296,
+    "longitude": 73.84466309999998
+  },
+  {
+    "id": "toilet-kml/86",
+    "name": "facility 157",
+    "latitude": 18.53532480000002,
+    "longitude": 73.8515112
+  },
+  {
+    "id": "toilet-kml/87",
+    "name": "facility 158",
+    "latitude": 18.49480330000002,
+    "longitude": 73.81314329999998
+  },
+  {
+    "id": "toilet-kml/88",
+    "name": "facility 159",
+    "latitude": 18.50200170000001,
+    "longitude": 73.84503060000002
+  },
+  {
+    "id": "toilet-kml/89",
+    "name": "facility 161",
+    "latitude": 18.53480600000002,
+    "longitude": 73.85165249999999
+  },
+  {
+    "id": "toilet-kml/90",
+    "name": "facility 162",
+    "latitude": 18.57792449999999,
+    "longitude": 73.89898629999998
+  },
+  {
+    "id": "toilet-kml/91",
+    "name": "facility 163",
+    "latitude": 18.50203020000001,
+    "longitude": 73.84488959999997
+  },
+  {
+    "id": "toilet-kml/92",
+    "name": "facility 164",
+    "latitude": 18.53294810000001,
+    "longitude": 73.85311690000002
+  },
+  {
+    "id": "toilet-kml/93",
+    "name": "facility 165",
+    "latitude": 18.50828000000001,
+    "longitude": 73.8611283
+  },
+  {
+    "id": "toilet-kml/94",
+    "name": "facility 166",
+    "latitude": 18.50281779999999,
+    "longitude": 73.8461333
+  },
+  {
+    "id": "toilet-kml/95",
+    "name": "facility 167",
+    "latitude": 18.59212550000001,
+    "longitude": 73.89084109999999
+  },
+  {
+    "id": "toilet-kml/96",
+    "name": "facility 168",
+    "latitude": 18.50281779999999,
+    "longitude": 73.8461333
+  },
+  {
+    "id": "toilet-kml/97",
+    "name": "facility 169",
+    "latitude": 18.5080866,
+    "longitude": 73.86279159999998
+  },
+  {
+    "id": "toilet-kml/98",
+    "name": "facility 170",
+    "latitude": 18.53321199999998,
+    "longitude": 73.8541611
+  },
+  {
+    "id": "toilet-kml/99",
+    "name": "facility 171",
+    "latitude": 18.50142300000001,
+    "longitude": 73.8471646
+  },
+  {
+    "id": "toilet-kml/100",
+    "name": "facility 172",
+    "latitude": 18.5982056,
+    "longitude": 73.897678
+  },
+  {
+    "id": "toilet-kml/101",
+    "name": "facility 173",
+    "latitude": 18.53088410000002,
+    "longitude": 73.8542195
+  },
+  {
+    "id": "toilet-kml/102",
+    "name": "facility 174",
+    "latitude": 18.5010582,
+    "longitude": 73.8470239
+  },
+  {
+    "id": "toilet-kml/103",
+    "name": "facility 176",
+    "latitude": 18.5013562,
+    "longitude": 73.84738679999997
+  },
+  {
+    "id": "toilet-kml/104",
+    "name": "facility 177",
+    "latitude": 18.49911409999998,
+    "longitude": 73.84907379999999
+  },
+  {
+    "id": "toilet-kml/105",
+    "name": "facility 178",
+    "latitude": 18.59307280000001,
+    "longitude": 73.89199559999999
+  },
+  {
+    "id": "toilet-kml/106",
+    "name": "facility 179",
+    "latitude": 18.50281779999999,
+    "longitude": 73.8461333
+  },
+  {
+    "id": "toilet-kml/107",
+    "name": "facility 180",
+    "latitude": 18.5039222,
+    "longitude": 73.850544
+  },
+  {
+    "id": "toilet-kml/108",
+    "name": "facility 181",
+    "latitude": 18.50173779999999,
+    "longitude": 73.8461333
+  },
+  {
+    "id": "toilet-kml/109",
+    "name": "facility 182",
+    "latitude": 18.50393469999999,
+    "longitude": 73.8483176
+  },
+  {
+    "id": "toilet-kml/110",
+    "name": "facility 183",
+    "latitude": 18.50050290000002,
+    "longitude": 73.85038330000002
+  },
+  {
+    "id": "toilet-kml/111",
+    "name": "facility 184",
+    "latitude": 18.5146054,
+    "longitude": 73.85514519999997
+  },
+  {
+    "id": "toilet-kml/112",
+    "name": "facility 185",
+    "latitude": 18.5040266,
+    "longitude": 73.9160833
+  },
+  {
+    "id": "toilet-kml/113",
+    "name": "facility 186",
+    "latitude": 18.5129148,
+    "longitude": 73.85458709999999
+  },
+  {
+    "id": "toilet-kml/114",
+    "name": "facility 188",
+    "latitude": 18.51191200000001,
+    "longitude": 73.8563668
+  },
+  {
+    "id": "toilet-kml/115",
+    "name": "facility 189",
+    "latitude": 18.5119124,
+    "longitude": 73.85636700000002
+  },
+  {
+    "id": "toilet-kml/116",
+    "name": "facility 190",
+    "latitude": 18.51267799999999,
+    "longitude": 73.85700750000002
+  },
+  {
+    "id": "toilet-kml/117",
+    "name": "facility 191",
+    "latitude": 18.50738649999998,
+    "longitude": 73.85311690000002
+  },
+  {
+    "id": "toilet-kml/118",
+    "name": "facility 192",
+    "latitude": 18.5111265,
+    "longitude": 73.8521892
+  },
+  {
+    "id": "toilet-kml/119",
+    "name": "facility 193",
+    "latitude": 18.51381739999999,
+    "longitude": 73.8537707
+  },
+  {
+    "id": "toilet-kml/120",
+    "name": "facility 194",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/121",
+    "name": "facility 195",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/122",
+    "name": "facility 196",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/123",
+    "name": "facility 197",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/124",
+    "name": "facility 199",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/125",
+    "name": "facility 200",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/126",
+    "name": "facility 201",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/127",
+    "name": "facility 203",
+    "latitude": 18.50028999999999,
+    "longitude": 73.85993489999998
+  },
+  {
+    "id": "toilet-kml/128",
+    "name": "facility 204",
+    "latitude": 18.50884329999998,
+    "longitude": 73.87229000000004
+  },
+  {
+    "id": "toilet-kml/129",
+    "name": "facility 205",
+    "latitude": 18.49868289999999,
+    "longitude": 73.86934070000001
+  },
+  {
+    "id": "toilet-kml/130",
+    "name": "facility 206",
+    "latitude": 18.5466078,
+    "longitude": 73.9022115
+  },
+  {
+    "id": "toilet-kml/131",
+    "name": "facility 207",
+    "latitude": 18.50380830000001,
+    "longitude": 73.83176
+  },
+  {
+    "id": "toilet-kml/132",
+    "name": "facility 209",
+    "latitude": 18.51322020000001,
+    "longitude": 73.8405215
+  },
+  {
+    "id": "toilet-kml/133",
+    "name": "facility 210",
+    "latitude": 18.49734129999998,
+    "longitude": 73.86927959999998
+  },
+  {
+    "id": "toilet-kml/134",
+    "name": "facility 211",
+    "latitude": 18.5639441,
+    "longitude": 73.81742550000001
+  },
+  {
+    "id": "toilet-kml/135",
+    "name": "facility 212",
+    "latitude": 18.55471700000002,
+    "longitude": 73.90570580000004
+  },
+  {
+    "id": "toilet-kml/136",
+    "name": "facility 213",
+    "latitude": 18.5042266,
+    "longitude": 73.83118830000002
+  },
+  {
+    "id": "toilet-kml/137",
+    "name": "facility 214",
+    "latitude": 18.5169816,
+    "longitude": 73.86291239999998
+  },
+  {
+    "id": "toilet-kml/138",
+    "name": "facility 215",
+    "latitude": 18.5032483,
+    "longitude": 73.87375989999998
+  },
+  {
+    "id": "toilet-kml/139",
+    "name": "facility 216",
+    "latitude": 18.49583419999998,
+    "longitude": 73.86928849999997
+  },
+  {
+    "id": "toilet-kml/140",
+    "name": "facility 217",
+    "latitude": 18.55465090000003,
+    "longitude": 73.90579070000003
+  },
+  {
+    "id": "toilet-kml/141",
+    "name": "facility 218",
+    "latitude": 18.56094999999999,
+    "longitude": 73.81428299999999
+  },
+  {
+    "id": "toilet-kml/142",
+    "name": "facility 219",
+    "latitude": 18.49192490000002,
+    "longitude": 73.8638333
+  },
+  {
+    "id": "toilet-kml/143",
+    "name": "facility 220",
+    "latitude": 18.49583419999998,
+    "longitude": 73.86928849999997
+  },
+  {
+    "id": "toilet-kml/144",
+    "name": "facility 222",
+    "latitude": 18.5194485,
+    "longitude": 73.8623681
+  },
+  {
+    "id": "toilet-kml/145",
+    "name": "facility 223",
+    "latitude": 18.4945983,
+    "longitude": 73.8571933
+  },
+  {
+    "id": "toilet-kml/146",
+    "name": "facility 224",
+    "latitude": 18.49566909999999,
+    "longitude": 73.8709477
+  },
+  {
+    "id": "toilet-kml/147",
+    "name": "facility 225",
+    "latitude": 18.5053366,
+    "longitude": 73.86972000000002
+  },
+  {
+    "id": "toilet-kml/148",
+    "name": "facility 226",
+    "latitude": 18.50447999999999,
+    "longitude": 73.83149999999999
+  },
+  {
+    "id": "toilet-kml/149",
+    "name": "facility 227",
+    "latitude": 18.55692799999998,
+    "longitude": 73.9106586
+  },
+  {
+    "id": "toilet-kml/150",
+    "name": "facility 228",
+    "latitude": 18.49553819999999,
+    "longitude": 73.87002349999999
+  },
+  {
+    "id": "toilet-kml/151",
+    "name": "facility 229",
+    "latitude": 18.5048579,
+    "longitude": 73.83494819999997
+  },
+  {
+    "id": "toilet-kml/152",
+    "name": "facility 230",
+    "latitude": 18.56106979999999,
+    "longitude": 73.8074894
+  },
+  {
+    "id": "toilet-kml/153",
+    "name": "facility 231",
+    "latitude": 18.5439408,
+    "longitude": 73.92285970000002
+  },
+  {
+    "id": "toilet-kml/154",
+    "name": "facility 232",
+    "latitude": 18.53260140000003,
+    "longitude": 73.84748899999998
+  },
+  {
+    "id": "toilet-kml/155",
+    "name": "facility 233",
+    "latitude": 18.53260140000003,
+    "longitude": 73.84748899999998
+  },
+  {
+    "id": "toilet-kml/156",
+    "name": "facility 235",
+    "latitude": 18.50618329999999,
+    "longitude": 73.8680683
+  },
+  {
+    "id": "toilet-kml/157",
+    "name": "facility 236",
+    "latitude": 18.5351603,
+    "longitude": 73.84875659999999
+  },
+  {
+    "id": "toilet-kml/158",
+    "name": "facility 237",
+    "latitude": 18.53449430000001,
+    "longitude": 73.8478722
+  },
+  {
+    "id": "toilet-kml/159",
+    "name": "facility 238",
+    "latitude": 18.50906300000001,
+    "longitude": 73.86614550000003
+  },
+  {
+    "id": "toilet-kml/160",
+    "name": "facility 239",
+    "latitude": 18.49954999999999,
+    "longitude": 73.85075660000001
+  },
+  {
+    "id": "toilet-kml/161",
+    "name": "facility 269",
+    "latitude": 18.4736633,
+    "longitude": 73.89039329999999
+  },
+  {
+    "id": "toilet-kml/162",
+    "name": "facility 240",
+    "latitude": 18.53284370000001,
+    "longitude": 73.8502648
+  },
+  {
+    "id": "toilet-kml/163",
+    "name": "facility 241",
+    "latitude": 18.53207280000001,
+    "longitude": 73.85059069999998
+  },
+  {
+    "id": "toilet-kml/164",
+    "name": "facility 242",
+    "latitude": 18.53284370000001,
+    "longitude": 73.8502648
+  },
+  {
+    "id": "toilet-kml/165",
+    "name": "facility 243",
+    "latitude": 18.53207280000001,
+    "longitude": 73.85059069999998
+  },
+  {
+    "id": "toilet-kml/166",
+    "name": "facility 244",
+    "latitude": 18.5357593,
+    "longitude": 73.8513053
+  },
+  {
+    "id": "toilet-kml/167",
+    "name": "facility 245",
+    "latitude": 18.49899660000001,
+    "longitude": 73.85157500000001
+  },
+  {
+    "id": "toilet-kml/168",
+    "name": "facility 246",
+    "latitude": 18.56420890000001,
+    "longitude": 73.94316200000002
+  },
+  {
+    "id": "toilet-kml/169",
+    "name": "facility 248",
+    "latitude": 18.49953330000001,
+    "longitude": 73.85188999999998
+  },
+  {
+    "id": "toilet-kml/170",
+    "name": "facility 249",
+    "latitude": 18.56352499999998,
+    "longitude": 73.93513810000003
+  },
+  {
+    "id": "toilet-kml/171",
+    "name": "facility 250",
+    "latitude": 18.53574039999999,
+    "longitude": 73.85014779999999
+  },
+  {
+    "id": "toilet-kml/172",
+    "name": "facility 251",
+    "latitude": 18.50128390000001,
+    "longitude": 73.8507769
+  },
+  {
+    "id": "toilet-kml/173",
+    "name": "facility 252",
+    "latitude": 18.50269830000001,
+    "longitude": 73.8519899
+  },
+  {
+    "id": "toilet-kml/174",
+    "name": "facility 253",
+    "latitude": 18.47354000000003,
+    "longitude": 73.89641
+  },
+  {
+    "id": "toilet-kml/175",
+    "name": "facility 254",
+    "latitude": 18.5055636,
+    "longitude": 73.91599220000002
+  },
+  {
+    "id": "toilet-kml/176",
+    "name": "facility 255",
+    "latitude": 18.50542750000001,
+    "longitude": 73.91618079999999
+  },
+  {
+    "id": "toilet-kml/177",
+    "name": "facility 256",
+    "latitude": 18.49216250000002,
+    "longitude": 73.89665890000002
+  },
+  {
+    "id": "toilet-kml/178",
+    "name": "facility 257",
+    "latitude": 18.5049405,
+    "longitude": 73.9183295
+  },
+  {
+    "id": "toilet-kml/179",
+    "name": "facility 258",
+    "latitude": 18.4757883,
+    "longitude": 73.89005659999998
+  },
+  {
+    "id": "toilet-kml/180",
+    "name": "facility 259",
+    "latitude": 18.44759469999999,
+    "longitude": 73.85790659999999
+  },
+  {
+    "id": "toilet-kml/181",
+    "name": "facility 260",
+    "latitude": 18.4923081,
+    "longitude": 73.9034707
+  },
+  {
+    "id": "toilet-kml/182",
+    "name": "facility 261",
+    "latitude": 18.47569999999997,
+    "longitude": 73.88963159999999
+  },
+  {
+    "id": "toilet-kml/183",
+    "name": "facility 264",
+    "latitude": 18.50449630000002,
+    "longitude": 73.9196863
+  },
+  {
+    "id": "toilet-kml/184",
+    "name": "facility 265",
+    "latitude": 18.47542659999998,
+    "longitude": 73.88965830000001
+  },
+  {
+    "id": "toilet-kml/185",
+    "name": "facility 267",
+    "latitude": 18.44782780000001,
+    "longitude": 73.85733500000002
+  },
+  {
+    "id": "toilet-kml/186",
+    "name": "facility 268",
+    "latitude": 18.50145010000001,
+    "longitude": 73.92416530000001
+  },
+  {
+    "id": "toilet-kml/187",
+    "name": "facility 270",
+    "latitude": 18.49519280000003,
+    "longitude": 73.8999812
+  },
+  {
+    "id": "toilet-kml/188",
+    "name": "facility 271",
+    "latitude": 18.49819280000001,
+    "longitude": 73.945779
+  },
+  {
+    "id": "toilet-kml/189",
+    "name": "facility 272",
+    "latitude": 18.49520910000002,
+    "longitude": 73.89981090000002
+  },
+  {
+    "id": "toilet-kml/190",
+    "name": "facility 273",
+    "latitude": 18.49934120000002,
+    "longitude": 73.94702739999998
+  },
+  {
+    "id": "toilet-kml/191",
+    "name": "facility 274",
+    "latitude": 18.50187640000003,
+    "longitude": 73.92374770000002
+  },
+  {
+    "id": "toilet-kml/192",
+    "name": "facility 275",
+    "latitude": 18.4962977,
+    "longitude": 73.8972847
+  },
+  {
+    "id": "toilet-kml/193",
+    "name": "facility 276",
+    "latitude": 18.50429639999998,
+    "longitude": 73.92110200000002
+  },
+  {
+    "id": "toilet-kml/194",
+    "name": "facility 280",
+    "latitude": 18.4547469,
+    "longitude": 73.8662032
+  },
+  {
+    "id": "toilet-kml/195",
+    "name": "facility 281",
+    "latitude": 18.50429639999998,
+    "longitude": 73.92110200000002
+  },
+  {
+    "id": "toilet-kml/196",
+    "name": "facility 282",
+    "latitude": 18.4545576,
+    "longitude": 73.85122490000002
+  },
+  {
+    "id": "toilet-kml/197",
+    "name": "facility 283",
+    "latitude": 18.50023540000003,
+    "longitude": 73.8992339
+  },
+  {
+    "id": "toilet-kml/198",
+    "name": "facility 284",
+    "latitude": 18.50360849999998,
+    "longitude": 73.92351370000002
+  },
+  {
+    "id": "toilet-kml/199",
+    "name": "facility 285",
+    "latitude": 18.49815660000001,
+    "longitude": 73.9320366
+  },
+  {
+    "id": "toilet-kml/200",
+    "name": "facility 286",
+    "latitude": 18.49944490000001,
+    "longitude": 73.93378160000002
+  },
+  {
+    "id": "toilet-kml/201",
+    "name": "facility 287",
+    "latitude": 18.4545576,
+    "longitude": 73.85122490000002
+  },
+  {
+    "id": "toilet-kml/202",
+    "name": "facility 288",
+    "latitude": 18.50179800000002,
+    "longitude": 73.925511
+  },
+  {
+    "id": "toilet-kml/203",
+    "name": "facility 289",
+    "latitude": 18.50626320000001,
+    "longitude": 73.93916710000002
+  },
+  {
+    "id": "toilet-kml/204",
+    "name": "facility 290",
+    "latitude": 18.49887,
+    "longitude": 73.93200000000002
+  },
+  {
+    "id": "toilet-kml/205",
+    "name": "facility 291",
+    "latitude": 18.49434360000003,
+    "longitude": 73.93506360000002
+  },
+  {
+    "id": "toilet-kml/206",
+    "name": "facility 293",
+    "latitude": 18.509572,
+    "longitude": 73.9386047
+  },
+  {
+    "id": "toilet-kml/207",
+    "name": "facility 294",
+    "latitude": 18.4529741,
+    "longitude": 73.8636135
+  },
+  {
+    "id": "toilet-kml/208",
+    "name": "facility 295",
+    "latitude": 18.44707529999998,
+    "longitude": 73.847438
+  },
+  {
+    "id": "toilet-kml/209",
+    "name": "facility 296",
+    "latitude": 18.50941950000001,
+    "longitude": 73.93744989999998
+  },
+  {
+    "id": "toilet-kml/210",
+    "name": "facility 297",
+    "latitude": 18.50099400000001,
+    "longitude": 73.93380660000001
+  },
+  {
+    "id": "toilet-kml/211",
+    "name": "facility 298",
+    "latitude": 18.44995219999997,
+    "longitude": 73.86257280000002
+  },
+  {
+    "id": "toilet-kml/212",
+    "name": "facility 299",
+    "latitude": 18.50745219999999,
+    "longitude": 73.93649099999998
+  },
+  {
+    "id": "toilet-kml/213",
+    "name": "facility 300",
+    "latitude": 18.50073349999999,
+    "longitude": 73.9328279
+  },
+  {
+    "id": "toilet-kml/214",
+    "name": "facility 301",
+    "latitude": 18.45234490000002,
+    "longitude": 73.8587172
+  },
+  {
+    "id": "toilet-kml/215",
+    "name": "facility 302",
+    "latitude": 18.4521771,
+    "longitude": 73.858541
+  },
+  {
+    "id": "toilet-kml/216",
+    "name": "facility 304",
+    "latitude": 18.45440800000002,
+    "longitude": 73.85962479999999
+  },
+  {
+    "id": "toilet-kml/217",
+    "name": "facility 305",
+    "latitude": 18.49909330000001,
+    "longitude": 73.9326433
+  },
+  {
+    "id": "toilet-kml/218",
+    "name": "facility 307",
+    "latitude": 18.47959499999999,
+    "longitude": 73.89263329999999
+  },
+  {
+    "id": "toilet-kml/219",
+    "name": "facility 308",
+    "latitude": 18.48206329999998,
+    "longitude": 73.8921383
+  },
+  {
+    "id": "toilet-kml/220",
+    "name": "facility 309",
+    "latitude": 18.48243030000001,
+    "longitude": 73.8930165
+  },
+  {
+    "id": "toilet-kml/221",
+    "name": "facility 310",
+    "latitude": 18.45180060000003,
+    "longitude": 73.85793849999999
+  },
+  {
+    "id": "toilet-kml/222",
+    "name": "facility 311",
+    "latitude": 18.45553739999998,
+    "longitude": 73.85625340000001
+  },
+  {
+    "id": "toilet-kml/223",
+    "name": "facility 312",
+    "latitude": 18.48396159999997,
+    "longitude": 73.89018329999999
+  },
+  {
+    "id": "toilet-kml/224",
+    "name": "facility 313",
+    "latitude": 18.45417289999999,
+    "longitude": 73.85822270000001
+  },
+  {
+    "id": "toilet-kml/225",
+    "name": "facility 314",
+    "latitude": 18.45509340000001,
+    "longitude": 73.8581125
+  },
+  {
+    "id": "toilet-kml/226",
+    "name": "facility 315",
+    "latitude": 18.52724829999999,
+    "longitude": 73.83731160000004
+  },
+  {
+    "id": "toilet-kml/227",
+    "name": "facility 316",
+    "latitude": 18.52778969999999,
+    "longitude": 73.8284534
+  },
+  {
+    "id": "toilet-kml/228",
+    "name": "facility 317",
+    "latitude": 18.52928600000001,
+    "longitude": 73.829324
+  },
+  {
+    "id": "toilet-kml/229",
+    "name": "facility 319",
+    "latitude": 18.5285155,
+    "longitude": 73.82801749999997
+  },
+  {
+    "id": "toilet-kml/230",
+    "name": "facility 320",
+    "latitude": 18.5191833,
+    "longitude": 73.86811330000002
+  },
+  {
+    "id": "toilet-kml/231",
+    "name": "facility 321",
+    "latitude": 18.527872,
+    "longitude": 73.8362088
+  },
+  {
+    "id": "toilet-kml/232",
+    "name": "facility 322",
+    "latitude": 18.52928570000002,
+    "longitude": 73.82932390000003
+  },
+  {
+    "id": "toilet-kml/233",
+    "name": "facility 324",
+    "latitude": 18.54645830000003,
+    "longitude": 73.7988848
+  },
+  {
+    "id": "toilet-kml/234",
+    "name": "facility 325",
+    "latitude": 18.5293366,
+    "longitude": 73.82840499999999
+  },
+  {
+    "id": "toilet-kml/235",
+    "name": "facility 326",
+    "latitude": 18.51571659999997,
+    "longitude": 73.86709990000001
+  },
+  {
+    "id": "toilet-kml/236",
+    "name": "facility 327",
+    "latitude": 18.54815469999998,
+    "longitude": 73.79864559999999
+  },
+  {
+    "id": "toilet-kml/237",
+    "name": "facility 328",
+    "latitude": 18.54797319999999,
+    "longitude": 73.7987071
+  },
+  {
+    "id": "toilet-kml/238",
+    "name": "facility 329",
+    "latitude": 18.54786060000002,
+    "longitude": 73.79869519999998
+  },
+  {
+    "id": "toilet-kml/239",
+    "name": "facility 331",
+    "latitude": 18.5478497,
+    "longitude": 73.79863190000002
+  },
+  {
+    "id": "toilet-kml/240",
+    "name": "facility 332",
+    "latitude": 18.5510059,
+    "longitude": 73.8172263
+  },
+  {
+    "id": "toilet-kml/241",
+    "name": "facility 334",
+    "latitude": 18.50714490000002,
+    "longitude": 73.82364000000001
+  },
+  {
+    "id": "toilet-kml/242",
+    "name": "facility 335",
+    "latitude": 18.5551824,
+    "longitude": 73.81833649999997
+  },
+  {
+    "id": "toilet-kml/243",
+    "name": "facility 336",
+    "latitude": 18.51086159999998,
+    "longitude": 73.81976
+  },
+  {
+    "id": "toilet-kml/244",
+    "name": "facility 337",
+    "latitude": 18.5168483,
+    "longitude": 73.86510499999999
+  },
+  {
+    "id": "toilet-kml/245",
+    "name": "facility 338",
+    "latitude": 18.5232777,
+    "longitude": 73.8432541
+  },
+  {
+    "id": "toilet-kml/246",
+    "name": "facility 339",
+    "latitude": 18.5230512,
+    "longitude": 73.84295490000001
+  },
+  {
+    "id": "toilet-kml/247",
+    "name": "facility 340",
+    "latitude": 18.51791159999997,
+    "longitude": 73.86391160000001
+  },
+  {
+    "id": "toilet-kml/248",
+    "name": "facility 341",
+    "latitude": 18.5215972,
+    "longitude": 73.84883769999999
+  },
+  {
+    "id": "toilet-kml/249",
+    "name": "facility 342",
+    "latitude": 18.52184479999999,
+    "longitude": 73.84905159999998
+  },
+  {
+    "id": "toilet-kml/250",
+    "name": "facility 343",
+    "latitude": 18.50979010000002,
+    "longitude": 73.8209304
+  },
+  {
+    "id": "toilet-kml/251",
+    "name": "facility 344",
+    "latitude": 18.52313830000002,
+    "longitude": 73.8545664
+  },
+  {
+    "id": "toilet-kml/252",
+    "name": "facility 345",
+    "latitude": 18.52331269999998,
+    "longitude": 73.8543234
+  },
+  {
+    "id": "toilet-kml/253",
+    "name": "facility 347",
+    "latitude": 18.5232487,
+    "longitude": 73.8542061
+  },
+  {
+    "id": "toilet-kml/254",
+    "name": "facility 348",
+    "latitude": 18.4599266,
+    "longitude": 73.81180999999997
+  },
+  {
+    "id": "toilet-kml/255",
+    "name": "facility 349",
+    "latitude": 18.4609416,
+    "longitude": 73.8124533
+  },
+  {
+    "id": "toilet-kml/256",
+    "name": "facility 350",
+    "latitude": 18.56972079999999,
+    "longitude": 73.834851
+  },
+  {
+    "id": "toilet-kml/257",
+    "name": "facility 351",
+    "latitude": 18.46511000000001,
+    "longitude": 73.81617499999999
+  },
+  {
+    "id": "toilet-kml/258",
+    "name": "facility 352",
+    "latitude": 18.46664659999998,
+    "longitude": 73.81785830000001
+  },
+  {
+    "id": "toilet-kml/259",
+    "name": "facility 353",
+    "latitude": 18.52110329999999,
+    "longitude": 73.86237660000002
+  },
+  {
+    "id": "toilet-kml/260",
+    "name": "facility 354",
+    "latitude": 18.5396923,
+    "longitude": 73.89320450000001
+  },
+  {
+    "id": "toilet-kml/261",
+    "name": "facility 355",
+    "latitude": 18.57006200000001,
+    "longitude": 73.83568029999999
+  },
+  {
+    "id": "toilet-kml/262",
+    "name": "facility 356",
+    "latitude": 18.55009079999998,
+    "longitude": 73.8868001
+  },
+  {
+    "id": "toilet-kml/263",
+    "name": "facility 357",
+    "latitude": 18.5211716,
+    "longitude": 73.86722830000001
+  },
+  {
+    "id": "toilet-kml/264",
+    "name": "facility 359",
+    "latitude": 18.55148579999998,
+    "longitude": 73.8875487
+  },
+  {
+    "id": "toilet-kml/265",
+    "name": "facility 360",
+    "latitude": 18.5708498,
+    "longitude": 73.83743500000001
+  },
+  {
+    "id": "toilet-kml/266",
+    "name": "facility 361",
+    "latitude": 18.53946899999999,
+    "longitude": 73.89604880000002
+  },
+  {
+    "id": "toilet-kml/267",
+    "name": "facility 362",
+    "latitude": 18.51264589999998,
+    "longitude": 73.83011340000002
+  },
+  {
+    "id": "toilet-kml/268",
+    "name": "facility 363",
+    "latitude": 18.5071166,
+    "longitude": 73.80482660000001
+  },
+  {
+    "id": "toilet-kml/269",
+    "name": "facility 364",
+    "latitude": 18.48347999999997,
+    "longitude": 73.82772829999999
+  },
+  {
+    "id": "toilet-kml/270",
+    "name": "facility 365",
+    "latitude": 18.57255729999999,
+    "longitude": 73.8357592
+  },
+  {
+    "id": "toilet-kml/271",
+    "name": "facility 366",
+    "latitude": 18.52887509999998,
+    "longitude": 73.83323350000002
+  },
+  {
+    "id": "toilet-kml/272",
+    "name": "facility 367",
+    "latitude": 18.52014829999998,
+    "longitude": 73.86447160000002
+  },
+  {
+    "id": "toilet-kml/273",
+    "name": "facility 368",
+    "latitude": 18.50849490000001,
+    "longitude": 73.82308269999999
+  },
+  {
+    "id": "toilet-kml/274",
+    "name": "facility 369",
+    "latitude": 18.52157030000001,
+    "longitude": 73.85513529999999
+  },
+  {
+    "id": "toilet-kml/275",
+    "name": "facility 370",
+    "latitude": 18.5381819,
+    "longitude": 73.89857969999998
+  },
+  {
+    "id": "toilet-kml/276",
+    "name": "facility 371",
+    "latitude": 18.57255670000002,
+    "longitude": 73.83575940000001
+  },
+  {
+    "id": "toilet-kml/277",
+    "name": "facility 372",
+    "latitude": 18.56995499999999,
+    "longitude": 73.83601830000002
+  },
+  {
+    "id": "toilet-kml/278",
+    "name": "facility 374",
+    "latitude": 18.5279001,
+    "longitude": 73.83630199999999
+  },
+  {
+    "id": "toilet-kml/279",
+    "name": "facility 375",
+    "latitude": 18.5453595,
+    "longitude": 73.88750260000002
+  },
+  {
+    "id": "toilet-kml/280",
+    "name": "facility 376",
+    "latitude": 18.57061850000001,
+    "longitude": 73.83624190000002
+  },
+  {
+    "id": "toilet-kml/281",
+    "name": "facility 377",
+    "latitude": 18.52966440000002,
+    "longitude": 73.8962922
+  },
+  {
+    "id": "toilet-kml/282",
+    "name": "facility 378",
+    "latitude": 18.50918000000002,
+    "longitude": 73.87009829999998
+  },
+  {
+    "id": "toilet-kml/283",
+    "name": "facility 379",
+    "latitude": 18.57104310000001,
+    "longitude": 73.8358781
+  },
+  {
+    "id": "toilet-kml/284",
+    "name": "facility 380",
+    "latitude": 18.50089020000001,
+    "longitude": 73.84790709999997
+  },
+  {
+    "id": "toilet-kml/285",
+    "name": "facility 381",
+    "latitude": 18.51096159999999,
+    "longitude": 73.8230666
+  },
+  {
+    "id": "toilet-kml/286",
+    "name": "facility 383",
+    "latitude": 18.52771510000001,
+    "longitude": 73.8363264
+  },
+  {
+    "id": "toilet-kml/287",
+    "name": "facility 385",
+    "latitude": 18.49992049999999,
+    "longitude": 73.8500856
+  },
+  {
+    "id": "toilet-kml/288",
+    "name": "facility 386",
+    "latitude": 18.5496263,
+    "longitude": 73.88032930000001
+  },
+  {
+    "id": "toilet-kml/289",
+    "name": "facility 387",
+    "latitude": 18.52571730000001,
+    "longitude": 73.86074680000002
+  },
+  {
+    "id": "toilet-kml/290",
+    "name": "facility 388",
+    "latitude": 18.53110620000001,
+    "longitude": 73.89462420000001
+  },
+  {
+    "id": "toilet-kml/291",
+    "name": "facility 390",
+    "latitude": 18.51089330000001,
+    "longitude": 73.82312000000003
+  },
+  {
+    "id": "toilet-kml/292",
+    "name": "facility 391",
+    "latitude": 18.530964,
+    "longitude": 73.8973881
+  },
+  {
+    "id": "toilet-kml/293",
+    "name": "facility 392",
+    "latitude": 18.52730669999999,
+    "longitude": 73.8626717
+  },
+  {
+    "id": "toilet-kml/294",
+    "name": "facility 393",
+    "latitude": 18.54641539999999,
+    "longitude": 73.87818390000001
+  },
+  {
+    "id": "toilet-kml/295",
+    "name": "facility 394",
+    "latitude": 18.52900890000002,
+    "longitude": 73.835226
+  },
+  {
+    "id": "toilet-kml/296",
+    "name": "facility 395",
+    "latitude": 18.530964,
+    "longitude": 73.8973881
+  },
+  {
+    "id": "toilet-kml/297",
+    "name": "facility 396",
+    "latitude": 18.51032660000001,
+    "longitude": 73.82238660000002
+  },
+  {
+    "id": "toilet-kml/298",
+    "name": "facility 397",
+    "latitude": 18.55087860000001,
+    "longitude": 73.87916949999997
+  },
+  {
+    "id": "toilet-kml/299",
+    "name": "facility 398",
+    "latitude": 18.52864360000001,
+    "longitude": 73.83471279999999
+  },
+  {
+    "id": "toilet-kml/300",
+    "name": "facility 399",
+    "latitude": 18.50913449999997,
+    "longitude": 73.83375679999999
+  },
+  {
+    "id": "toilet-kml/301",
+    "name": "facility 400",
+    "latitude": 18.57299960000002,
+    "longitude": 73.8359075
+  },
+  {
+    "id": "toilet-kml/302",
+    "name": "facility 401",
+    "latitude": 18.53322500000002,
+    "longitude": 73.8953019
+  },
+  {
+    "id": "toilet-kml/303",
+    "name": "facility 403",
+    "latitude": 18.5282174,
+    "longitude": 73.83502170000001
+  },
+  {
+    "id": "toilet-kml/304",
+    "name": "facility 404",
+    "latitude": 18.51054,
+    "longitude": 73.82212659999998
+  },
+  {
+    "id": "toilet-kml/305",
+    "name": "facility 405",
+    "latitude": 18.502745,
+    "longitude": 73.81754829999998
+  },
+  {
+    "id": "toilet-kml/306",
+    "name": "facility 461",
+    "latitude": 18.5031227,
+    "longitude": 73.85789499999998
+  },
+  {
+    "id": "toilet-kml/307",
+    "name": "facility 406",
+    "latitude": 18.48830520000001,
+    "longitude": 73.82857490000002
+  },
+  {
+    "id": "toilet-kml/308",
+    "name": "facility 407",
+    "latitude": 18.53315639999998,
+    "longitude": 73.89890379999999
+  },
+  {
+    "id": "toilet-kml/309",
+    "name": "facility 408",
+    "latitude": 18.54820780000001,
+    "longitude": 73.87203719999998
+  },
+  {
+    "id": "toilet-kml/310",
+    "name": "facility 409",
+    "latitude": 18.57285030000002,
+    "longitude": 73.8345588
+  },
+  {
+    "id": "toilet-kml/311",
+    "name": "facility 410",
+    "latitude": 18.49791829999999,
+    "longitude": 73.94913500000003
+  },
+  {
+    "id": "toilet-kml/312",
+    "name": "facility 411",
+    "latitude": 18.5284643,
+    "longitude": 73.8350665
+  },
+  {
+    "id": "toilet-kml/313",
+    "name": "facility 412",
+    "latitude": 18.54661679999999,
+    "longitude": 73.87412010000001
+  },
+  {
+    "id": "toilet-kml/314",
+    "name": "facility 414",
+    "latitude": 18.5322862,
+    "longitude": 73.8986396
+  },
+  {
+    "id": "toilet-kml/315",
+    "name": "facility 415",
+    "latitude": 18.5107,
+    "longitude": 73.82192000000002
+  },
+  {
+    "id": "toilet-kml/316",
+    "name": "facility 416",
+    "latitude": 18.5452957,
+    "longitude": 73.87716130000001
+  },
+  {
+    "id": "toilet-kml/317",
+    "name": "facility 417",
+    "latitude": 18.49249159999999,
+    "longitude": 73.83596330000002
+  },
+  {
+    "id": "toilet-kml/318",
+    "name": "facility 418",
+    "latitude": 18.44578029999999,
+    "longitude": 73.8594458
+  },
+  {
+    "id": "toilet-kml/319",
+    "name": "facility 419",
+    "latitude": 18.52734589999999,
+    "longitude": 73.8327546
+  },
+  {
+    "id": "toilet-kml/320",
+    "name": "facility 420",
+    "latitude": 18.54414520000001,
+    "longitude": 73.88028020000003
+  },
+  {
+    "id": "toilet-kml/321",
+    "name": "facility 421",
+    "latitude": 18.54022680000002,
+    "longitude": 73.9008574
+  },
+  {
+    "id": "toilet-kml/322",
+    "name": "facility 422",
+    "latitude": 18.51098999999998,
+    "longitude": 73.8222516
+  },
+  {
+    "id": "toilet-kml/323",
+    "name": "facility 423",
+    "latitude": 18.52737529999999,
+    "longitude": 73.832115
+  },
+  {
+    "id": "toilet-kml/324",
+    "name": "facility 424",
+    "latitude": 18.54691669999998,
+    "longitude": 73.88407330000001
+  },
+  {
+    "id": "toilet-kml/325",
+    "name": "facility 425",
+    "latitude": 18.44787660000001,
+    "longitude": 73.8598168
+  },
+  {
+    "id": "toilet-kml/326",
+    "name": "facility 427",
+    "latitude": 18.53941149999999,
+    "longitude": 73.90059289999998
+  },
+  {
+    "id": "toilet-kml/327",
+    "name": "facility 428",
+    "latitude": 18.49321160000001,
+    "longitude": 73.83575659999998
+  },
+  {
+    "id": "toilet-kml/328",
+    "name": "facility 429",
+    "latitude": 18.51472830000002,
+    "longitude": 73.86427
+  },
+  {
+    "id": "toilet-kml/329",
+    "name": "facility 430",
+    "latitude": 18.54791039999999,
+    "longitude": 73.88409220000001
+  },
+  {
+    "id": "toilet-kml/330",
+    "name": "facility 431",
+    "latitude": 18.5394411,
+    "longitude": 73.9005569
+  },
+  {
+    "id": "toilet-kml/331",
+    "name": "facility 432",
+    "latitude": 18.5588614,
+    "longitude": 73.8297214
+  },
+  {
+    "id": "toilet-kml/332",
+    "name": "facility 433",
+    "latitude": 18.4999221,
+    "longitude": 73.85008920000001
+  },
+  {
+    "id": "toilet-kml/333",
+    "name": "facility 434",
+    "latitude": 18.52346810000001,
+    "longitude": 73.84262599999998
+  },
+  {
+    "id": "toilet-kml/334",
+    "name": "facility 435",
+    "latitude": 18.55961859999999,
+    "longitude": 73.8294235
+  },
+  {
+    "id": "toilet-kml/335",
+    "name": "facility 436",
+    "latitude": 18.55947839999997,
+    "longitude": 73.82939469999998
+  },
+  {
+    "id": "toilet-kml/336",
+    "name": "facility 437",
+    "latitude": 18.53173580000003,
+    "longitude": 73.8351061
+  },
+  {
+    "id": "toilet-kml/337",
+    "name": "facility 438",
+    "latitude": 18.51333859999998,
+    "longitude": 73.86383680000002
+  },
+  {
+    "id": "toilet-kml/338",
+    "name": "facility 440",
+    "latitude": 18.53336849999998,
+    "longitude": 73.83731160000004
+  },
+  {
+    "id": "toilet-kml/339",
+    "name": "facility 441",
+    "latitude": 18.5638721,
+    "longitude": 73.8303065
+  },
+  {
+    "id": "toilet-kml/340",
+    "name": "facility 442",
+    "latitude": 18.51387560000001,
+    "longitude": 73.86561319999998
+  },
+  {
+    "id": "toilet-kml/341",
+    "name": "facility 443",
+    "latitude": 18.56491810000002,
+    "longitude": 73.82805619999998
+  },
+  {
+    "id": "toilet-kml/342",
+    "name": "facility 16",
+    "latitude": 18.49678829999998,
+    "longitude": 73.84328160000003
+  },
+  {
+    "id": "toilet-kml/343",
+    "name": "facility 446",
+    "latitude": 18.56387269999997,
+    "longitude": 73.8303064
+  },
+  {
+    "id": "toilet-kml/344",
+    "name": "facility 447",
+    "latitude": 18.51428390000002,
+    "longitude": 73.8645613
+  },
+  {
+    "id": "toilet-kml/345",
+    "name": "facility 448",
+    "latitude": 18.51541960000002,
+    "longitude": 73.862673
+  },
+  {
+    "id": "toilet-kml/346",
+    "name": "facility 449",
+    "latitude": 18.51469949999999,
+    "longitude": 73.862673
+  },
+  {
+    "id": "toilet-kml/347",
+    "name": "facility 450",
+    "latitude": 18.51428390000002,
+    "longitude": 73.8645613
+  },
+  {
+    "id": "toilet-kml/348",
+    "name": "facility 451",
+    "latitude": 18.50000349999998,
+    "longitude": 73.863287
+  },
+  {
+    "id": "toilet-kml/349",
+    "name": "facility 452",
+    "latitude": 18.51428449999998,
+    "longitude": 73.86456140000001
+  },
+  {
+    "id": "toilet-kml/350",
+    "name": "facility 453",
+    "latitude": 18.50183469999998,
+    "longitude": 73.86377559999998
+  },
+  {
+    "id": "toilet-kml/351",
+    "name": "facility 454",
+    "latitude": 18.50183469999998,
+    "longitude": 73.86377559999998
+  },
+  {
+    "id": "toilet-kml/352",
+    "name": "facility 455",
+    "latitude": 18.50183469999998,
+    "longitude": 73.86377559999998
+  },
+  {
+    "id": "toilet-kml/353",
+    "name": "facility 456",
+    "latitude": 18.502259,
+    "longitude": 73.85992909999999
+  },
+  {
+    "id": "toilet-kml/354",
+    "name": "facility 457",
+    "latitude": 18.5030392,
+    "longitude": 73.86053190000003
+  },
+  {
+    "id": "toilet-kml/355",
+    "name": "facility 458",
+    "latitude": 18.50367180000002,
+    "longitude": 73.86109319999998
+  },
+  {
+    "id": "toilet-kml/356",
+    "name": "facility 460",
+    "latitude": 18.5019088,
+    "longitude": 73.8586452
+  },
+  {
+    "id": "toilet-kml/357",
+    "name": "facility 462",
+    "latitude": 18.52343060000002,
+    "longitude": 73.8506923
+  },
+  {
+    "id": "toilet-kml/358",
+    "name": "facility 463",
+    "latitude": 18.5235564,
+    "longitude": 73.8510999
+  },
+  {
+    "id": "toilet-kml/359",
+    "name": "facility 464",
+    "latitude": 18.48589830000002,
+    "longitude": 73.852625
+  },
+  {
+    "id": "toilet-kml/360",
+    "name": "facility 465",
+    "latitude": 18.48586499999998,
+    "longitude": 73.85251
+  },
+  {
+    "id": "toilet-kml/361",
+    "name": "facility 466",
+    "latitude": 18.48367829999999,
+    "longitude": 73.85531500000003
+  },
+  {
+    "id": "toilet-kml/362",
+    "name": "facility 467",
+    "latitude": 18.51984139999997,
+    "longitude": 73.8431928
+  },
+  {
+    "id": "toilet-kml/363",
+    "name": "facility 468",
+    "latitude": 18.51022000000002,
+    "longitude": 73.86285329999997
+  },
+  {
+    "id": "toilet-kml/364",
+    "name": "facility 469",
+    "latitude": 18.50912659999999,
+    "longitude": 73.86304999999997
+  },
+  {
+    "id": "toilet-kml/365",
+    "name": "facility 470",
+    "latitude": 18.47660830000003,
+    "longitude": 73.85643329999999
+  },
+  {
+    "id": "toilet-kml/366",
+    "name": "facility 471",
+    "latitude": 18.51986039999998,
+    "longitude": 73.84122450000001
+  },
+  {
+    "id": "toilet-kml/367",
+    "name": "facility 473",
+    "latitude": 18.4767249,
+    "longitude": 73.85470659999997
+  },
+  {
+    "id": "toilet-kml/368",
+    "name": "facility 474",
+    "latitude": 18.5079185,
+    "longitude": 73.865595
+  },
+  {
+    "id": "toilet-kml/369",
+    "name": "facility 475",
+    "latitude": 18.49478160000002,
+    "longitude": 73.81305
+  },
+  {
+    "id": "toilet-kml/370",
+    "name": "facility 476",
+    "latitude": 18.50759329999999,
+    "longitude": 73.86570489999998
+  },
+  {
+    "id": "toilet-kml/371",
+    "name": "facility 477",
+    "latitude": 18.53067640000002,
+    "longitude": 73.82324659999999
+  },
+  {
+    "id": "toilet-kml/372",
+    "name": "facility 478",
+    "latitude": 18.50880660000002,
+    "longitude": 73.86667330000002
+  },
+  {
+    "id": "toilet-kml/373",
+    "name": "facility 479",
+    "latitude": 18.53107829999998,
+    "longitude": 73.82306349999999
+  },
+  {
+    "id": "toilet-kml/374",
+    "name": "facility 480",
+    "latitude": 18.487525,
+    "longitude": 73.84726330000002
+  },
+  {
+    "id": "toilet-kml/375",
+    "name": "facility 481",
+    "latitude": 18.50973999999999,
+    "longitude": 73.86757160000003
+  },
+  {
+    "id": "toilet-kml/376",
+    "name": "facility 482",
+    "latitude": 18.5349772,
+    "longitude": 73.8257171
+  },
+  {
+    "id": "toilet-kml/377",
+    "name": "facility 483",
+    "latitude": 18.53377370000002,
+    "longitude": 73.8486756
+  },
+  {
+    "id": "toilet-kml/378",
+    "name": "facility 484",
+    "latitude": 18.53105170000002,
+    "longitude": 73.85201419999999
+  },
+  {
+    "id": "toilet-kml/379",
+    "name": "facility 485",
+    "latitude": 18.53287810000002,
+    "longitude": 73.8483582
+  },
+  {
+    "id": "toilet-kml/380",
+    "name": "facility 486",
+    "latitude": 18.52853500000002,
+    "longitude": 73.82434180000001
+  },
+  {
+    "id": "toilet-kml/381",
+    "name": "facility 488",
+    "latitude": 18.4912566,
+    "longitude": 73.8498983
+  },
+  {
+    "id": "toilet-kml/382",
+    "name": "facility 489",
+    "latitude": 18.527944,
+    "longitude": 73.82642739999999
+  },
+  {
+    "id": "toilet-kml/383",
+    "name": "facility 490",
+    "latitude": 18.5083716,
+    "longitude": 73.86739329999999
+  },
+  {
+    "id": "toilet-kml/384",
+    "name": "facility 491",
+    "latitude": 18.49226169999999,
+    "longitude": 73.8494049
+  },
+  {
+    "id": "toilet-kml/385",
+    "name": "facility 492",
+    "latitude": 18.49262669999998,
+    "longitude": 73.85080609999999
+  },
+  {
+    "id": "toilet-kml/386",
+    "name": "facility 493",
+    "latitude": 18.56281200000002,
+    "longitude": 73.81752260000002
+  },
+  {
+    "id": "toilet-kml/387",
+    "name": "facility 494",
+    "latitude": 18.491515,
+    "longitude": 73.8544716
+  },
+  {
+    "id": "toilet-kml/388",
+    "name": "facility 495",
+    "latitude": 18.49577660000001,
+    "longitude": 73.83156830000001
+  },
+  {
+    "id": "toilet-kml/389",
+    "name": "facility 496",
+    "latitude": 18.56264939999999,
+    "longitude": 73.88790319999998
+  },
+  {
+    "id": "toilet-kml/390",
+    "name": "facility 497",
+    "latitude": 18.4907716,
+    "longitude": 73.8575516
+  },
+  {
+    "id": "toilet-kml/391",
+    "name": "facility 498",
+    "latitude": 18.5405754,
+    "longitude": 73.82942859999999
+  },
+  {
+    "id": "toilet-kml/392",
+    "name": "facility 499",
+    "latitude": 18.56301359999999,
+    "longitude": 73.8290051
+  },
+  {
+    "id": "toilet-kml/393",
+    "name": "facility 500",
+    "latitude": 18.5668583,
+    "longitude": 73.88349130000002
+  },
+  {
+    "id": "toilet-kml/394",
+    "name": "facility 501",
+    "latitude": 18.49785500000003,
+    "longitude": 73.9002966
+  },
+  {
+    "id": "toilet-kml/395",
+    "name": "facility 1",
+    "latitude": 18.52692369999999,
+    "longitude": 73.83727689999999
+  },
+  {
+    "id": "toilet-kml/396",
+    "name": "facility 2",
+    "latitude": 18.5112666,
+    "longitude": 73.82246000000002
+  },
+  {
+    "id": "toilet-kml/397",
+    "name": "facility 8",
+    "latitude": 18.5449118,
+    "longitude": 73.8828458
+  },
+  {
+    "id": "toilet-kml/398",
+    "name": "facility 9",
+    "latitude": 18.5455537,
+    "longitude": 73.88619369999999
+  },
+  {
+    "id": "toilet-kml/399",
+    "name": "facility 10",
+    "latitude": 18.52796830000001,
+    "longitude": 73.83731160000004
+  },
+  {
+    "id": "toilet-kml/400",
+    "name": "facility 11",
+    "latitude": 18.52769490000001,
+    "longitude": 73.83566480000002
+  },
+  {
+    "id": "toilet-kml/401",
+    "name": "facility 13",
+    "latitude": 18.511852,
+    "longitude": 73.8631797
+  },
+  {
+    "id": "toilet-kml/402",
+    "name": "facility 14",
+    "latitude": 18.49678829999998,
+    "longitude": 73.84328160000003
+  },
+  {
+    "id": "toilet-kml/403",
+    "name": "facility 15",
+    "latitude": 18.5276918,
+    "longitude": 73.83564970000002
+  },
+  {
+    "id": "toilet-kml/404",
+    "name": "facility 503",
+    "latitude": 18.5331561,
+    "longitude": 73.8262528
+  },
+  {
+    "id": "toilet-kml/405",
+    "name": "facility 504",
+    "latitude": 18.56446410000002,
+    "longitude": 73.82958960000003
+  },
+  {
+    "id": "toilet-kml/406",
+    "name": "facility 505",
+    "latitude": 18.5685635,
+    "longitude": 73.8815397
+  },
+  {
+    "id": "toilet-kml/407",
+    "name": "facility 506",
+    "latitude": 18.4992516,
+    "longitude": 73.8257016
+  },
+  {
+    "id": "toilet-kml/408",
+    "name": "facility 507",
+    "latitude": 18.56416409999998,
+    "longitude": 73.83032270000002
+  },
+  {
+    "id": "toilet-kml/409",
+    "name": "facility 508",
+    "latitude": 18.5132466,
+    "longitude": 73.8712949
+  },
+  {
+    "id": "toilet-kml/410",
+    "name": "facility 509",
+    "latitude": 18.57402980000001,
+    "longitude": 73.8910249
+  },
+  {
+    "id": "toilet-kml/411",
+    "name": "facility 510",
+    "latitude": 18.5749335,
+    "longitude": 73.89764200000002
+  },
+  {
+    "id": "toilet-kml/412",
+    "name": "facility 511",
+    "latitude": 18.53338450000003,
+    "longitude": 73.8253319
+  },
+  {
+    "id": "toilet-kml/413",
+    "name": "facility 513",
+    "latitude": 18.51511280000001,
+    "longitude": 73.86860430000003
+  },
+  {
+    "id": "toilet-kml/414",
+    "name": "facility 514",
+    "latitude": 18.56335239999997,
+    "longitude": 73.82890879999998
+  },
+  {
+    "id": "toilet-kml/415",
+    "name": "facility 515",
+    "latitude": 18.57495730000001,
+    "longitude": 73.89776119999998
+  },
+  {
+    "id": "toilet-kml/416",
+    "name": "facility 516",
+    "latitude": 18.56358530000001,
+    "longitude": 73.8300921
+  },
+  {
+    "id": "toilet-kml/417",
+    "name": "facility 517",
+    "latitude": 18.56533050000001,
+    "longitude": 73.89424630000003
+  },
+  {
+    "id": "toilet-kml/418",
+    "name": "facility 518",
+    "latitude": 18.56348070000003,
+    "longitude": 73.8285805
+  },
+  {
+    "id": "toilet-kml/419",
+    "name": "facility 519",
+    "latitude": 18.5626838,
+    "longitude": 73.82881619999999
+  },
+  {
+    "id": "toilet-kml/420",
+    "name": "facility 520",
+    "latitude": 18.49868289999999,
+    "longitude": 73.86934070000001
+  },
+  {
+    "id": "toilet-kml/421",
+    "name": "facility 521",
+    "latitude": 18.50551999999999,
+    "longitude": 73.87313160000001
+  },
+  {
+    "id": "toilet-kml/422",
+    "name": "facility 522",
+    "latitude": 18.56151600000002,
+    "longitude": 73.89689120000001
+  },
+  {
+    "id": "toilet-kml/423",
+    "name": "facility 523",
+    "latitude": 18.5634079,
+    "longitude": 73.82894809999999
+  },
+  {
+    "id": "toilet-kml/424",
+    "name": "facility 524",
+    "latitude": 18.5577464,
+    "longitude": 73.8969142
+  },
+  {
+    "id": "toilet-kml/425",
+    "name": "facility 525",
+    "latitude": 18.50658999999999,
+    "longitude": 73.87465659999997
+  },
+  {
+    "id": "toilet-kml/426",
+    "name": "facility 527",
+    "latitude": 18.49868289999999,
+    "longitude": 73.86934070000001
+  },
+  {
+    "id": "toilet-kml/427",
+    "name": "facility 528",
+    "latitude": 18.510755,
+    "longitude": 73.87424829999999
+  },
+  {
+    "id": "toilet-kml/428",
+    "name": "facility 529",
+    "latitude": 18.56620190000001,
+    "longitude": 73.81318920000001
+  },
+  {
+    "id": "toilet-kml/429",
+    "name": "facility 530",
+    "latitude": 18.495863,
+    "longitude": 73.8730055
+  },
+  {
+    "id": "toilet-kml/430",
+    "name": "facility 532",
+    "latitude": 18.53132360000001,
+    "longitude": 73.85391259999999
+  },
+  {
+    "id": "toilet-kml/431",
+    "name": "facility 533",
+    "latitude": 18.49286860000001,
+    "longitude": 73.86945810000002
+  },
+  {
+    "id": "toilet-kml/432",
+    "name": "facility 534",
+    "latitude": 18.49924160000001,
+    "longitude": 73.85815329999998
+  },
+  {
+    "id": "toilet-kml/433",
+    "name": "facility 535",
+    "latitude": 18.4988216,
+    "longitude": 73.85774500000001
+  },
+  {
+    "id": "toilet-kml/434",
+    "name": "facility 536",
+    "latitude": 18.49744829999999,
+    "longitude": 73.8518216
+  },
+  {
+    "id": "toilet-kml/435",
+    "name": "facility 537",
+    "latitude": 18.49371659999999,
+    "longitude": 73.85093660000003
+  },
+  {
+    "id": "toilet-kml/436",
+    "name": "facility 538",
+    "latitude": 18.4923376,
+    "longitude": 73.85343380000002
+  },
+  {
+    "id": "toilet-kml/437",
+    "name": "facility 539",
+    "latitude": 18.49569500000001,
+    "longitude": 73.85571660000001
+  },
+  {
+    "id": "toilet-kml/438",
+    "name": "facility 540",
+    "latitude": 18.51112230000001,
+    "longitude": 73.84427560000002
+  },
+  {
+    "id": "toilet-kml/439",
+    "name": "facility 541",
+    "latitude": 18.49297,
+    "longitude": 73.8150483
+  },
+  {
+    "id": "toilet-kml/440",
+    "name": "facility 542",
+    "latitude": 18.49265090000002,
+    "longitude": 73.815458
+  },
+  {
+    "id": "toilet-kml/441",
+    "name": "facility 543",
+    "latitude": 18.49301329999999,
+    "longitude": 73.81557160000001
+  },
+  {
+    "id": "toilet-kml/442",
+    "name": "facility 545",
+    "latitude": 18.49489700000001,
+    "longitude": 73.8131146
+  },
+  {
+    "id": "toilet-kml/443",
+    "name": "facility 546",
+    "latitude": 18.49492,
+    "longitude": 73.81310150000003
+  },
+  {
+    "id": "toilet-kml/444",
+    "name": "facility 547",
+    "latitude": 18.49265130000001,
+    "longitude": 73.8154585
+  },
+  {
+    "id": "toilet-kml/445",
+    "name": "facility 548",
+    "latitude": 18.49269829999999,
+    "longitude": 73.81567500000001
+  },
+  {
+    "id": "toilet-kml/446",
+    "name": "facility 549",
+    "latitude": 18.49265139999998,
+    "longitude": 73.81545829999999
+  },
+  {
+    "id": "toilet-kml/447",
+    "name": "facility 550",
+    "latitude": 18.4926512,
+    "longitude": 73.81545819999998
+  },
+  {
+    "id": "toilet-kml/448",
+    "name": "facility 551",
+    "latitude": 18.4926512,
+    "longitude": 73.81545810000001
+  },
+  {
+    "id": "toilet-kml/449",
+    "name": "facility 17",
+    "latitude": 18.50726099999999,
+    "longitude": 73.84054609999998
+  },
+  {
+    "id": "toilet-kml/450",
+    "name": "facility 21",
+    "latitude": 18.53556069999999,
+    "longitude": 73.8376792
+  },
+  {
+    "id": "toilet-kml/451",
+    "name": "facility 32",
+    "latitude": 18.52164719999998,
+    "longitude": 73.8419056
+  },
+  {
+    "id": "toilet-kml/452",
+    "name": "facility 44",
+    "latitude": 18.56889559999998,
+    "longitude": 73.87694559999998
+  },
+  {
+    "id": "toilet-kml/453",
+    "name": "facility 57",
+    "latitude": 18.4571085,
+    "longitude": 73.85105979999999
+  },
+  {
+    "id": "toilet-kml/454",
+    "name": "facility 72",
+    "latitude": 18.511495,
+    "longitude": 73.86803160000001
+  },
+  {
+    "id": "toilet-kml/455",
+    "name": "facility 79",
+    "latitude": 18.514135,
+    "longitude": 73.8671533
+  },
+  {
+    "id": "toilet-kml/456",
+    "name": "facility 83",
+    "latitude": 18.47113289999999,
+    "longitude": 73.8634763
+  },
+  {
+    "id": "toilet-kml/457",
+    "name": "facility 101",
+    "latitude": 18.51512000000001,
+    "longitude": 73.822185
+  },
+  {
+    "id": "toilet-kml/458",
+    "name": "facility 18",
+    "latitude": 18.5003815,
+    "longitude": 73.849818
+  },
+  {
+    "id": "toilet-kml/459",
+    "name": "facility 19",
+    "latitude": 18.51259320000001,
+    "longitude": 73.86286469999999
+  },
+  {
+    "id": "toilet-kml/460",
+    "name": "facility 20",
+    "latitude": 18.54185569999998,
+    "longitude": 73.88551189999997
+  },
+  {
+    "id": "toilet-kml/461",
+    "name": "facility 22",
+    "latitude": 18.56115410000001,
+    "longitude": 73.82914729999997
+  },
+  {
+    "id": "toilet-kml/462",
+    "name": "facility 23",
+    "latitude": 18.50285830000002,
+    "longitude": 73.84120789999999
+  },
+  {
+    "id": "toilet-kml/463",
+    "name": "facility 154",
+    "latitude": 18.5783965,
+    "longitude": 73.89922069999999
+  },
+  {
+    "id": "toilet-kml/464",
+    "name": "facility 155",
+    "latitude": 18.57651009999999,
+    "longitude": 73.9010795
+  },
+  {
+    "id": "toilet-kml/465",
+    "name": "facility 3",
+    "latitude": 18.52670239999999,
+    "longitude": 73.86143790000001
+  },
+  {
+    "id": "toilet-kml/466",
+    "name": "facility 4",
+    "latitude": 18.50675,
+    "longitude": 73.78411660000002
+  },
+  {
+    "id": "toilet-kml/467",
+    "name": "facility 5",
+    "latitude": 18.54424929999999,
+    "longitude": 73.8774767
+  },
+  {
+    "id": "toilet-kml/468",
+    "name": "facility 6",
+    "latitude": 18.53152529999999,
+    "longitude": 73.89544189999997
+  },
+  {
+    "id": "toilet-kml/469",
+    "name": "facility 7",
+    "latitude": 18.5273629,
+    "longitude": 73.83698149999998
+  },
+  {
+    "id": "toilet-kml/470",
+    "name": "facility 12",
+    "latitude": 18.46131489999999,
+    "longitude": 73.86730299999999
+  },
+  {
+    "id": "toilet-kml/471",
+    "name": "facility 24",
+    "latitude": 18.54185569999998,
+    "longitude": 73.88551189999997
+  },
+  {
+    "id": "toilet-kml/472",
+    "name": "facility 25",
+    "latitude": 18.5356057,
+    "longitude": 73.8388217
+  },
+  {
+    "id": "toilet-kml/473",
+    "name": "facility 26",
+    "latitude": 18.56046430000001,
+    "longitude": 73.82902650000001
+  },
+  {
+    "id": "toilet-kml/474",
+    "name": "facility 27",
+    "latitude": 18.51176000000002,
+    "longitude": 73.8634966
+  },
+  {
+    "id": "toilet-kml/475",
+    "name": "facility 28",
+    "latitude": 18.49847329999999,
+    "longitude": 73.84960999999998
+  },
+  {
+    "id": "toilet-kml/476",
+    "name": "facility 112",
+    "latitude": 18.5134616,
+    "longitude": 73.84721219999999
+  },
+  {
+    "id": "toilet-kml/477",
+    "name": "facility 125",
+    "latitude": 18.57435500000001,
+    "longitude": 73.878548
+  },
+  {
+    "id": "toilet-kml/478",
+    "name": "facility 138",
+    "latitude": 18.50871340000002,
+    "longitude": 73.84356039999999
+  },
+  {
+    "id": "toilet-kml/479",
+    "name": "facility 140",
+    "latitude": 18.54995310000002,
+    "longitude": 73.85498289999997
+  },
+  {
+    "id": "toilet-kml/480",
+    "name": "facility 151",
+    "latitude": 18.57967799999999,
+    "longitude": 73.89921829999999
+  },
+  {
+    "id": "toilet-kml/481",
+    "name": "facility 160",
+    "latitude": 18.50692160000001,
+    "longitude": 73.8634
+  },
+  {
+    "id": "toilet-kml/482",
+    "name": "facility 175",
+    "latitude": 18.5334406,
+    "longitude": 73.85423609999997
+  },
+  {
+    "id": "toilet-kml/483",
+    "name": "facility 187",
+    "latitude": 18.51261410000003,
+    "longitude": 73.85593499999997
+  },
+  {
+    "id": "toilet-kml/484",
+    "name": "facility 198",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/485",
+    "name": "facility 202",
+    "latitude": 18.52955710000002,
+    "longitude": 73.82665149999998
+  },
+  {
+    "id": "toilet-kml/486",
+    "name": "facility 208",
+    "latitude": 18.5674935,
+    "longitude": 73.81428119999997
+  },
+  {
+    "id": "toilet-kml/487",
+    "name": "facility 221",
+    "latitude": 18.55600370000001,
+    "longitude": 73.90812010000003
+  },
+  {
+    "id": "toilet-kml/488",
+    "name": "facility 234",
+    "latitude": 18.54277339999997,
+    "longitude": 73.9241049
+  },
+  {
+    "id": "toilet-kml/489",
+    "name": "facility 247",
+    "latitude": 18.53647580000001,
+    "longitude": 73.85097469999998
+  },
+  {
+    "id": "toilet-kml/490",
+    "name": "facility 262",
+    "latitude": 18.44754480000002,
+    "longitude": 73.85804489999997
+  },
+  {
+    "id": "toilet-kml/491",
+    "name": "facility 263",
+    "latitude": 18.44782850000003,
+    "longitude": 73.85733500000002
+  },
+  {
+    "id": "toilet-kml/492",
+    "name": "facility 266",
+    "latitude": 18.49472889999997,
+    "longitude": 73.90140250000002
+  },
+  {
+    "id": "toilet-kml/493",
+    "name": "facility 277",
+    "latitude": 18.49609,
+    "longitude": 73.92842500000002
+  },
+  {
+    "id": "toilet-kml/494",
+    "name": "facility 292",
+    "latitude": 18.50110240000002,
+    "longitude": 73.93363490000003
+  },
+  {
+    "id": "toilet-kml/495",
+    "name": "facility 306",
+    "latitude": 18.4734416,
+    "longitude": 73.88939490000003
+  },
+  {
+    "id": "toilet-kml/496",
+    "name": "facility 29",
+    "latitude": 18.49852999999997,
+    "longitude": 73.84949159999998
+  },
+  {
+    "id": "toilet-kml/497",
+    "name": "facility 30",
+    "latitude": 18.50286449999997,
+    "longitude": 73.84124000000001
+  },
+  {
+    "id": "toilet-kml/498",
+    "name": "facility 31",
+    "latitude": 18.52214430000003,
+    "longitude": 73.84146030000001
+  },
+  {
+    "id": "toilet-kml/499",
+    "name": "facility 33",
+    "latitude": 18.51612190000001,
+    "longitude": 73.84294099999998
+  },
+  {
+    "id": "toilet-kml/500",
+    "name": "facility 34",
+    "latitude": 18.51687520000003,
+    "longitude": 73.8443478
+  },
+  {
+    "id": "toilet-kml/501",
+    "name": "facility 35",
+    "latitude": 18.5174579,
+    "longitude": 73.8445091
+  },
+  {
+    "id": "toilet-kml/502",
+    "name": "facility 36",
+    "latitude": 18.51908209999998,
+    "longitude": 73.84686839999999
+  },
+  {
+    "id": "toilet-kml/503",
+    "name": "facility 37",
+    "latitude": 18.51956039999998,
+    "longitude": 73.8454376
+  },
+  {
+    "id": "toilet-kml/504",
+    "name": "facility 38",
+    "latitude": 18.4795633,
+    "longitude": 73.80558159999998
+  },
+  {
+    "id": "toilet-kml/505",
+    "name": "facility 39",
+    "latitude": 18.47274120000001,
+    "longitude": 73.85457760000001
+  },
+  {
+    "id": "toilet-kml/506",
+    "name": "facility 40",
+    "latitude": 18.480725,
+    "longitude": 73.80183160000001
+  },
+  {
+    "id": "toilet-kml/507",
+    "name": "facility 41",
+    "latitude": 18.56721550000002,
+    "longitude": 73.87939260000002
+  },
+  {
+    "id": "toilet-kml/508",
+    "name": "facility 42",
+    "latitude": 18.46867490000001,
+    "longitude": 73.85242610000002
+  },
+  {
+    "id": "toilet-kml/509",
+    "name": "facility 43",
+    "latitude": 18.4682743,
+    "longitude": 73.8519845
+  },
+  {
+    "id": "toilet-kml/510",
+    "name": "facility 45",
+    "latitude": 18.4677894,
+    "longitude": 73.85188080000002
+  },
+  {
+    "id": "toilet-kml/511",
+    "name": "facility 46",
+    "latitude": 18.48920329999998,
+    "longitude": 73.86635
+  },
+  {
+    "id": "toilet-kml/512",
+    "name": "facility 47",
+    "latitude": 18.56920760000002,
+    "longitude": 73.87663870000002
+  },
+  {
+    "id": "toilet-kml/513",
+    "name": "facility 48",
+    "latitude": 18.48949,
+    "longitude": 73.86377
+  },
+  {
+    "id": "toilet-kml/514",
+    "name": "facility 49",
+    "latitude": 18.52417309999998,
+    "longitude": 73.84396880000001
+  },
+  {
+    "id": "toilet-kml/515",
+    "name": "facility 50",
+    "latitude": 18.56905069999998,
+    "longitude": 73.87622859999998
+  },
+  {
+    "id": "toilet-kml/516",
+    "name": "facility 51",
+    "latitude": 18.46794549999997,
+    "longitude": 73.84878889999999
+  },
+  {
+    "id": "toilet-kml/517",
+    "name": "facility 52",
+    "latitude": 18.49031159999999,
+    "longitude": 73.86354499999997
+  },
+  {
+    "id": "toilet-kml/518",
+    "name": "facility 53",
+    "latitude": 18.47842159999998,
+    "longitude": 73.80515659999999
+  },
+  {
+    "id": "toilet-kml/519",
+    "name": "facility 54",
+    "latitude": 18.46605939999999,
+    "longitude": 73.85284419999999
+  },
+  {
+    "id": "toilet-kml/520",
+    "name": "facility 55",
+    "latitude": 18.56940170000001,
+    "longitude": 73.87593209999999
+  },
+  {
+    "id": "toilet-kml/521",
+    "name": "facility 56",
+    "latitude": 18.49196159999998,
+    "longitude": 73.85901500000001
+  },
+  {
+    "id": "toilet-kml/522",
+    "name": "facility 531",
+    "latitude": 18.50177830000003,
+    "longitude": 73.85710830000001
+  },
+  {
+    "id": "toilet-kml/523",
+    "name": "facility 303",
+    "latitude": 18.50038419999999,
+    "longitude": 73.93090209999998
+  },
+  {
+    "id": "toilet-kml/524",
+    "name": "facility 318",
+    "latitude": 18.51926660000002,
+    "longitude": 73.867035
+  },
+  {
+    "id": "toilet-kml/525",
+    "name": "facility 323",
+    "latitude": 18.52859720000001,
+    "longitude": 73.8280815
+  },
+  {
+    "id": "toilet-kml/526",
+    "name": "facility 333",
+    "latitude": 18.55507779999998,
+    "longitude": 73.81664890000002
+  },
+  {
+    "id": "toilet-kml/527",
+    "name": "facility 346",
+    "latitude": 18.4473016,
+    "longitude": 73.812135
+  },
+  {
+    "id": "toilet-kml/528",
+    "name": "facility 358",
+    "latitude": 18.50707679999998,
+    "longitude": 73.82775819999999
+  },
+  {
+    "id": "toilet-kml/529",
+    "name": "facility 373",
+    "latitude": 18.50958969999999,
+    "longitude": 73.82270530000001
+  },
+  {
+    "id": "toilet-kml/530",
+    "name": "facility 382",
+    "latitude": 18.5493385,
+    "longitude": 73.88015830000002
+  },
+  {
+    "id": "toilet-kml/531",
+    "name": "facility 384",
+    "latitude": 18.51091999999998,
+    "longitude": 73.8227316
+  },
+  {
+    "id": "toilet-kml/532",
+    "name": "facility 389",
+    "latitude": 18.52760459999998,
+    "longitude": 73.8627426
+  },
+  {
+    "id": "toilet-kml/533",
+    "name": "facility 402",
+    "latitude": 18.5527145,
+    "longitude": 73.8793214
+  },
+  {
+    "id": "toilet-kml/534",
+    "name": "facility 413",
+    "latitude": 18.51292350000001,
+    "longitude": 73.8670833
+  },
+  {
+    "id": "toilet-kml/535",
+    "name": "facility 426",
+    "latitude": 18.50675930000001,
+    "longitude": 73.83576499999997
+  },
+  {
+    "id": "toilet-kml/536",
+    "name": "facility 439",
+    "latitude": 18.53259070000002,
+    "longitude": 73.83589669999999
+  },
+  {
+    "id": "toilet-kml/537",
+    "name": "facility 444",
+    "latitude": 18.5129916,
+    "longitude": 73.86458899999998
+  },
+  {
+    "id": "toilet-kml/538",
+    "name": "facility 445",
+    "latitude": 18.51428390000002,
+    "longitude": 73.8645613
+  },
+  {
+    "id": "toilet-kml/539",
+    "name": "facility 459",
+    "latitude": 18.50363939999998,
+    "longitude": 73.86114879999998
+  },
+  {
+    "id": "toilet-kml/540",
+    "name": "facility 472",
+    "latitude": 18.50634500000002,
+    "longitude": 73.86457500000002
+  },
+  {
+    "id": "toilet-kml/541",
+    "name": "facility 487",
+    "latitude": 18.50811159999999,
+    "longitude": 73.86705660000003
+  },
+  {
+    "id": "toilet-kml/542",
+    "name": "facility 502",
+    "latitude": 18.51345329999999,
+    "longitude": 73.8688116
+  },
+  {
+    "id": "toilet-kml/543",
+    "name": "facility 512",
+    "latitude": 18.49810659999999,
+    "longitude": 73.82512000000001
+  },
+  {
+    "id": "toilet-kml/544",
+    "name": "facility 526",
+    "latitude": 18.5610216,
+    "longitude": 73.81399020000002
+  },
+  {
+    "id": "toilet-kml/545",
+    "name": "facility 544",
+    "latitude": 18.49477309999999,
+    "longitude": 73.8135523
+  },
+  {
+    "id": "toilet-kml/546",
+    "name": "facility 75",
+    "latitude": 18.53898250000002,
+    "longitude": 73.8638182
+  },
+  {
+    "id": "toilet-kml/547",
+    "name": "facility 98",
+    "latitude": 18.54003790000002,
+    "longitude": 73.86479670000001
+  }
+]

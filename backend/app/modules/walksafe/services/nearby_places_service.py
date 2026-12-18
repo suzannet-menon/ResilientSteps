@@ -30,6 +30,12 @@ CATEGORY_FILTERS: dict[str, tuple[str, ...]] = {
         'nwr["amenity"="hospital"]',
         'nwr["healthcare"="hospital"]',
     ),
+    "pharmacy": (
+        'nwr["amenity"="pharmacy"]',
+        'nwr["healthcare"="pharmacy"]',
+        'nwr["shop"="chemist"]',
+    ),
+    "toilets": ('nwr["amenity"="toilets"]',),
     "police": ('nwr["amenity"="police"]',),
     "metro": (
         'nwr["railway"="station"]["station"="subway"]',
@@ -44,6 +50,8 @@ CATEGORY_FILTERS: dict[str, tuple[str, ...]] = {
 
 NOMINATIM_QUERIES: dict[str, str] = {
     "hospital": "hospital",
+    "pharmacy": "pharmacy",
+    "toilets": "public toilets",
     "police": "police station",
     "metro": "metro station",
     "bus": "bus stop",
@@ -100,6 +108,8 @@ def _name(tags: dict[str, Any], category: str) -> str:
         return value
     return {
         "hospital": "Unnamed hospital",
+        "pharmacy": "Unnamed pharmacy",
+        "toilets": "Public toilet",
         "police": "Unnamed police station",
         "metro": "Unnamed metro station",
         "bus": "Unnamed bus stop",
@@ -120,6 +130,14 @@ def _classify_tags(tags: dict[str, Any]) -> str | None:
     amenity = str(tags.get("amenity", ""))
     if amenity == "hospital" or str(tags.get("healthcare", "")) == "hospital":
         return "hospital"
+    if (
+        amenity == "pharmacy"
+        or str(tags.get("healthcare", "")) == "pharmacy"
+        or str(tags.get("shop", "")) == "chemist"
+    ):
+        return "pharmacy"
+    if amenity == "toilets":
+        return "toilets"
     if amenity == "police":
         return "police"
     railway = str(tags.get("railway", ""))
@@ -178,7 +196,7 @@ def _place_from_nominatim(
         return None
     display_name = str(item.get("display_name", "")).strip()
     name = display_name.split(",", 1)[0].strip() or _name({}, category)
-    return {
+    place = {
         "id": f"nominatim/{item.get('place_id', '')}",
         "name": name,
         "category": category,
@@ -187,6 +205,23 @@ def _place_from_nominatim(
         "address": display_name or None,
         "distance_m": round(_distance_meters(lat, lon, place_lat, place_lon)),
     }
+    if category in ("pharmacy", "toilets"):
+        extratags = item.get("extratags")
+        opening_hours = (
+            extratags.get("opening_hours")
+            if isinstance(extratags, dict)
+            else None
+        )
+        place["opening_hours"] = (
+            opening_hours.strip()
+            if isinstance(opening_hours, str) and opening_hours.strip()
+            else None
+        )
+        if category == "toilets":
+            for tag in ("fee", "wheelchair"):
+                value = extratags.get(tag) if isinstance(extratags, dict) else None
+                place[tag] = value.strip() if isinstance(value, str) and value.strip() else None
+    return place
 
 
 async def _find_nominatim_places(
@@ -206,6 +241,7 @@ async def _find_nominatim_places(
                 "format": "jsonv2",
                 "limit": str(MAX_RESULTS),
                 "addressdetails": "1",
+                "extratags": "1",
                 "viewbox": _viewbox(lat, lon, radius_m),
                 "bounded": "1",
             },
@@ -367,6 +403,31 @@ async def find_nearby_places(
                 "longitude": place_lon,
                 "address": _address(tags),
                 "distance_m": round(distance),
+                **(
+                    {
+                        "opening_hours": (
+                            tags.get("opening_hours").strip()
+                            if isinstance(tags.get("opening_hours"), str)
+                            and tags.get("opening_hours").strip()
+                            else None
+                        ),
+                        **(
+                            {
+                                tag: (
+                                    tags.get(tag).strip()
+                                    if isinstance(tags.get(tag), str)
+                                    and tags.get(tag).strip()
+                                    else None
+                                )
+                                for tag in ("fee", "wheelchair")
+                            }
+                            if place_category == "toilets"
+                            else {}
+                        ),
+                    }
+                    if place_category in ("pharmacy", "toilets")
+                    else {}
+                ),
             }
         )
 

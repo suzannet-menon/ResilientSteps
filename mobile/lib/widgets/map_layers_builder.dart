@@ -48,7 +48,6 @@ class MapLayersBuilder {
   static const Color _scoredSegmentBorder = Color(0xE6FFFFFF);
   static const Color _activeSegmentBorder = Color(0xEBFFFFFF);
 
-
   static List<Polyline> buildRoutePolylines({
     required ScoredRoute route,
     required RouteProgressSplit? progress,
@@ -118,16 +117,8 @@ class MapLayersBuilder {
     }
 
     polylines.addAll(<Polyline>[
-      Polyline(
-        points: routePoints,
-        strokeWidth: 16,
-        color: _routeBaseGlow,
-      ),
-      Polyline(
-        points: routePoints,
-        strokeWidth: 11,
-        color: _routeBaseCore,
-      ),
+      Polyline(points: routePoints, strokeWidth: 16, color: _routeBaseGlow),
+      Polyline(points: routePoints, strokeWidth: 11, color: _routeBaseCore),
     ]);
 
     if (scoredSegments.isEmpty) {
@@ -414,6 +405,10 @@ class MapLayersBuilder {
         return Icons.near_me_rounded;
       case NearbyCategory.hospital:
         return Icons.local_hospital_rounded;
+      case NearbyCategory.pharmacy:
+        return Icons.medical_services_rounded;
+      case NearbyCategory.toilets:
+        return Icons.wc_rounded;
       case NearbyCategory.police:
         return Icons.local_police_rounded;
       case NearbyCategory.metro:
